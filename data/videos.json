@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-18T15:30:22.975Z",
+  "updatedAt": "2026-12-18T20:32:25.470Z",
   "videos": [
+    {
+      "id": "iOfNPsG-iJQ",
+      "title": "Major Discolored Healing Potion - Part 2",
+      "url": "https://www.youtube.com/watch?v=iOfNPsG-iJQ",
+      "thumbnail": "https://i.ytimg.com/vi/iOfNPsG-iJQ/hqdefault.jpg",
+      "published": "2026-12-18T16:39:52+00:00"
+    },
+    {
+      "id": "9iZFl2q_f8g",
+      "title": "80 Gold/Hour SOLO Enhancement Shaman Farm - WoW Forever Gold Guide",
+      "url": "https://www.youtube.com/watch?v=9iZFl2q_f8g",
+      "thumbnail": "https://i.ytimg.com/vi/9iZFl2q_f8g/hqdefault.jpg",
+      "published": "2026-12-18T16:39:26+00:00"
+    },
     {
       "id": "58v8QklRSFw",
       "title": "How you can heal yourself with 4k instant as a shaman 🔥 #worldofwarcraft #krazplayswow",
@@ -70,20 +84,6 @@
       "url": "https://www.youtube.com/watch?v=mLUO-wUx2B0",
       "thumbnail": "https://i.ytimg.com/vi/mLUO-wUx2B0/hqdefault.jpg",
       "published": "2026-12-13T14:37:51+00:00"
-    },
-    {
-      "id": "EuMno992ijk",
-      "title": "is this bad or no? | #krazplayswow on #Twitch",
-      "url": "https://www.youtube.com/watch?v=EuMno992ijk",
-      "thumbnail": "https://i.ytimg.com/vi/EuMno992ijk/hqdefault.jpg",
-      "published": "2026-12-13T12:57:39+00:00"
-    },
-    {
-      "id": "zKQB4qNDUJE",
-      "title": "Feign this...hunter :D | #krazplayswow on #Twitch",
-      "url": "https://www.youtube.com/watch?v=zKQB4qNDUJE",
-      "thumbnail": "https://i.ytimg.com/vi/zKQB4qNDUJE/hqdefault.jpg",
-      "published": "2026-12-12T17:30:24+00:00"
     }
   ]
 }
