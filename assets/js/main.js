@@ -106,7 +106,7 @@
       document.body.classList.toggle("is-live", live);
       $("#live-pill")?.classList.toggle("on", live);
       $$("[data-live-dot]").forEach(d => d.classList.toggle("on", live));
-      $$("[data-live-text]").forEach(el => (el.textContent = live ? `LIVE NOW · up ${t}` : "Offline — check the schedule"));
+      $$("[data-live-text]").forEach(el => (el.textContent = live ? `LIVE NOW · up ${t}` : "Offline right now"));
     } catch { /* ignore */ }
   }
   checkLive(); setInterval(checkLive, 120000);
