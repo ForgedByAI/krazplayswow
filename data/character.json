@@ -1,0 +1,180 @@
+{
+  "updatedAt": "2026-12-18T14:34:54.706Z",
+  "armoryUpdatedAt": "2026-12-18T14:24:19Z",
+  "name": "Kraz",
+  "title": "Stone Guard Kraz",
+  "level": 60,
+  "race": "Orc",
+  "className": "Shaman",
+  "faction": "Horde",
+  "spec": "Enhancement",
+  "talents": "17/34/0",
+  "talentTrees": [
+    "Elemental Combat",
+    "Enhancement"
+  ],
+  "guild": "The Sanctuary",
+  "realm": "Warforged",
+  "region": "eu",
+  "ruleset": "PvP",
+  "armoryUrl": "https://worldofwarcraft.blizzard.com/en-us/forever/eu/armory/character/kraz-warforged",
+  "render": "https://render.worldofwarcraft.com/forever-eu/character/6950/72/7693640-main-raw.png",
+  "background": "https://render.worldofwarcraft.com/profile-backgrounds/v2/armory_bg_race_orc.jpg",
+  "avatar": "https://render.worldofwarcraft.com/forever-eu/character/6950/72/7693640-avatar.jpg",
+  "stats": [
+    {
+      "k": "Level",
+      "v": 60
+    },
+    {
+      "k": "Honorable Kills",
+      "v": "3,534"
+    },
+    {
+      "k": "PvP Rank",
+      "v": 6
+    },
+    {
+      "k": "Talents",
+      "v": "17/34/0"
+    },
+    {
+      "k": "Health",
+      "v": "4,495"
+    },
+    {
+      "k": "Mana",
+      "v": "4,390"
+    }
+  ],
+  "professions": [
+    {
+      "name": "Enchanting",
+      "skill": 277,
+      "max": 300,
+      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/136244.jpg"
+    },
+    {
+      "name": "Alchemy",
+      "skill": 300,
+      "max": 300,
+      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/136240.jpg"
+    },
+    {
+      "name": "Cooking",
+      "skill": 18,
+      "max": 75,
+      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133971.jpg"
+    },
+    {
+      "name": "Fishing",
+      "skill": 75,
+      "max": 150,
+      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/136245.jpg"
+    },
+    {
+      "name": "First Aid",
+      "skill": 66,
+      "max": 150,
+      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135966.jpg"
+    }
+  ],
+  "equipment": [
+    {
+      "slot": "Head",
+      "name": "Black Dragonscale Helm",
+      "quality": "EPIC",
+      "enchant": "Attack Speed +1%"
+    },
+    {
+      "slot": "Neck",
+      "name": "Mark of Fordring",
+      "quality": "RARE",
+      "enchant": "Strength +5"
+    },
+    {
+      "slot": "Shoulders",
+      "name": "Premier Linked Shoulders",
+      "quality": "RARE",
+      "enchant": ""
+    },
+    {
+      "slot": "Back",
+      "name": "Arcanoweave Cloak",
+      "quality": "RARE",
+      "enchant": "Agility +3"
+    },
+    {
+      "slot": "Chest",
+      "name": "Bloodmail Hauberk",
+      "quality": "RARE",
+      "enchant": "Spell Power +5 and Armor +32"
+    },
+    {
+      "slot": "Wrist",
+      "name": "Bands of The Five Thunders",
+      "quality": "RARE",
+      "enchant": "Strength +7"
+    },
+    {
+      "slot": "Hands",
+      "name": "Fists of The Five Thunders",
+      "quality": "EPIC",
+      "enchant": "Haste +1%"
+    },
+    {
+      "slot": "Waist",
+      "name": "Girdle of The Five Thunders",
+      "quality": "RARE",
+      "enchant": ""
+    },
+    {
+      "slot": "Legs",
+      "name": "Leggings of Destruction",
+      "quality": "RARE",
+      "enchant": "Spell Power +5 and Armor +32"
+    },
+    {
+      "slot": "Feet",
+      "name": "Premier Linked Greaves",
+      "quality": "RARE",
+      "enchant": "Speed Increase"
+    },
+    {
+      "slot": "Ring 1",
+      "name": "Blackstone Ring",
+      "quality": "RARE",
+      "enchant": ""
+    },
+    {
+      "slot": "Ring 2",
+      "name": "Don Julio's Band",
+      "quality": "EPIC",
+      "enchant": ""
+    },
+    {
+      "slot": "Trinket 1",
+      "name": "Blackhand's Breadth",
+      "quality": "RARE",
+      "enchant": ""
+    },
+    {
+      "slot": "Trinket 2",
+      "name": "Smolderweb's Eye",
+      "quality": "RARE",
+      "enchant": ""
+    },
+    {
+      "slot": "Main Hand",
+      "name": "The Unstoppable Force",
+      "quality": "EPIC",
+      "enchant": "Crusader, Wizard Oil, Windfury 4"
+    },
+    {
+      "slot": "Ranged",
+      "name": "Totem of the Storm",
+      "quality": "RARE",
+      "enchant": ""
+    }
+  ]
+}

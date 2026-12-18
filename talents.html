@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en" data-root="">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Talent Calculator — WoW: Forever · KrazPlaysWoW</title>
+  <meta name="description" content="Up-to-date WoW: Forever talent calculators for every class, plus the latest class tuning from Blizzard.">
+  <meta name="theme-color" content="#7d0a10">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;900&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="talents">
+  <header id="site-header"></header>
+  <main>
+    <section class="page-hero">
+      <div class="wrap">
+        <div class="crumbs"><a href="index.html">Home</a> / Talent Calculator</div>
+        <div class="eyebrow">World of Warcraft: Forever</div>
+        <h1 style="font-size:clamp(2rem,5vw,3.4rem)">Talent Calculator</h1>
+        <p class="lead muted" style="max-width:720px">Pick a class to open its WoW: Forever talent calculator. Each one is kept current with the latest hotfixes and patches. Below are the newest class changes straight from Blizzard.</p>
+      </div>
+    </section>
+
+    <section style="padding-top:44px">
+      <div class="wrap">
+        <div class="class-grid" id="class-grid"></div>
+
+        <div class="panel framed panel-pad" id="class-panel" style="margin-top:26px">
+          <h2 id="cp-title" style="margin-bottom:6px">Choose a class</h2>
+          <p class="muted" id="cp-sub">Select a class above to see its calculators.</p>
+          <div class="provider-row" id="cp-links"></div>
+          <div id="cp-extra"></div>
+        </div>
+      </div>
+    </section>
+
+    <section style="padding-top:20px">
+      <div class="wrap">
+        <div class="sec-head">
+          <div><span class="kicker">Blue Tracker</span><h2>Latest class &amp; talent changes</h2></div>
+          <a href="bluetracker.html">All blue posts →</a>
+        </div>
+        <div class="panel"><ul class="blue-list" id="class-changes"></ul></div>
+      </div>
+    </section>
+  </main>
+  <div id="site-footer"></div>
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/main.js"></script>
+  <script>
+  (function () {
+    const { $, esc, ago, getJSON } = window.KRAZ_UTIL;
+    // Class colours follow the classic in-game palette.
+    const CLASSES = [
+      { id: "warrior", name: "Warrior", c: "#C69B6D", trees: "Arms · Fury · Protection" },
+      { id: "paladin", name: "Paladin", c: "#F48CBA", trees: "Holy · Protection · Retribution" },
+      { id: "hunter",  name: "Hunter",  c: "#AAD372", trees: "Beast Mastery · Marksmanship · Survival" },
+      { id: "rogue",   name: "Rogue",   c: "#FFF468", trees: "Assassination · Combat · Subtlety" },
+      { id: "priest",  name: "Priest",  c: "#FFFFFF", trees: "Discipline · Holy · Shadow" },
+      { id: "shaman",  name: "Shaman",  c: "#2F8CFF", trees: "Elemental · Enhancement · Restoration" },
+      { id: "mage",    name: "Mage",    c: "#3FC7EB", trees: "Arcane · Fire · Frost" },
+      { id: "warlock", name: "Warlock", c: "#8788EE", trees: "Affliction · Demonology · Destruction" },
+      { id: "druid",   name: "Druid",   c: "#FF7C0A", trees: "Balance · Feral · Restoration" }
+    ];
+    // Calculators that track WoW: Forever patches. Add/remove providers here.
+    const PROVIDERS = [
+      { name: "Mobalytics", url: id => `https://mobalytics.gg/wow-forever/${id}-talent-calculator`, note: "marks talents changed from Classic" },
+      { name: "Icy Veins",  url: id => `https://www.icy-veins.com/wow-forever/${id}-talent-calculator` },
+      { name: "Timesaver",  url: id => `https://timesaver.gg/tools/wow-forever/talent-calculator/${id}`, note: "preset builds" }
+    ];
+
+    const grid = $("#class-grid");
+    grid.innerHTML = CLASSES.map(k => `
+      <button class="class-tile" style="--c:${k.c}" data-id="${k.id}">
+        <div class="ci">${k.name[0]}</div><b>${k.name}</b><small>${k.trees}</small>
+      </button>`).join("");
+
+    function pick(id) {
+      const k = CLASSES.find(x => x.id === id); if (!k) return;
+      grid.querySelectorAll(".class-tile").forEach(t => t.classList.toggle("on", t.dataset.id === id));
+      $("#cp-title").innerHTML = `<span style="color:${k.c}">${k.name}</span> talent calculators`;
+      $("#cp-sub").textContent = k.trees;
+      $("#cp-links").innerHTML = PROVIDERS.map((p, i) => `
+        <a class="btn ${i ? "ghost" : ""}" href="${p.url(k.id)}" target="_blank" rel="noopener">${p.name} ↗</a>`).join("") +
+        `<span class="muted" style="align-self:center;font-size:.85rem">${PROVIDERS.filter(p => p.note).map(p => p.name + ": " + p.note).join(" · ")}</span>`;
+      $("#cp-extra").innerHTML = id === "shaman" ? `
+        <div class="callout blue" style="margin-top:22px"><b>Kraz's Shaman builds:</b> leveling and PvP talent paths with explanations are in the
+        <a href="guides/shaman-leveling.html#talents">Leveling guide</a> and <a href="guides/shaman-pvp.html#talents">PvP guide</a>.</div>` : "";
+      history.replaceState(null, "", "#" + id);
+    }
+    grid.addEventListener("click", e => { const t = e.target.closest(".class-tile"); if (t) pick(t.dataset.id); });
+    pick((location.hash || "#shaman").slice(1));
+
+    // Latest class / talent related blue posts
+    (async () => {
+      const data = await getJSON("data/bluetracker.json");
+      const re = /class|tuning|talent|hotfix|patch|development notes/i;
+      const posts = (data?.posts || []).filter(p => re.test(p.title + " " + p.excerpt)).slice(0, 6);
+      $("#class-changes").innerHTML = posts.length ? posts.map(p => `
+        <li class="blue-item">
+          <div class="blue-badge">B</div>
+          <div><h3><a href="${esc(p.url)}" target="_blank" rel="noopener">${esc(p.title)}</a></h3><p>${esc(p.excerpt)}</p></div>
+          <time>${ago(p.date)}</time>
+        </li>`).join("") : `<li class="empty">Class changes appear here after the first automatic sync.</li>`;
+    })();
+  })();
+  </script>
+</body>
+</html>

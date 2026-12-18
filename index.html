@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en" data-root="">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>KrazPlaysWoW — Horde Shaman · World of Warcraft: Forever</title>
+  <meta name="description" content="KrazPlaysWoW — Horde Shaman content creator for World of Warcraft: Forever. Live streams, Shaman guides, Blue Tracker and talent calculators.">
+  <meta property="og:title" content="KrazPlaysWoW — For the Horde">
+  <meta property="og:description" content="Live streams, Shaman guides, Blue Tracker and talent calculators for WoW: Forever.">
+  <meta name="theme-color" content="#7d0a10">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;900&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body data-page="home">
+  <header id="site-header"></header>
+
+  <main>
+    <!-- HERO -->
+    <section class="hero">
+      <div class="wrap">
+        <div>
+          <div class="eyebrow">World of Warcraft: Forever</div>
+          <h1>Blood &amp; <span class="red">Thunder</span></h1>
+          <p class="lead">Horde Shaman streams, no-nonsense guides and every blue post that matters for WoW: Forever — all in one place.</p>
+          <div class="cta">
+            <a class="btn" data-href="twitch" target="_blank" rel="noopener"><span data-icon="twitch"></span> Watch live</a>
+            <a class="btn ghost" href="guides/index.html">Shaman guides</a>
+          </div>
+          <div class="lok">Lok'tar Ogar</div>
+        </div>
+        <div class="hero-crest" data-icon="crest"></div>
+      </div>
+    </section>
+
+    <!-- LIVE -->
+    <section id="live">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <div><span class="kicker">Twitch</span><h2>On the stream</h2></div>
+          <a data-href="twitch" target="_blank" rel="noopener">twitch.tv/krazplayswow →</a>
+        </div>
+        <div class="stream-grid reveal">
+          <div class="panel player" id="twitch-player"></div>
+          <div class="panel framed panel-pad">
+            <div class="status-row"><span class="dot" data-live-dot></span><b data-live-text>Checking status…</b></div>
+            <div id="schedule-box">
+              <h3>Stream schedule</h3>
+              <ul class="schedule" id="schedule"></ul>
+            </div>
+            <p class="muted" style="font-size:.95rem" id="schedule-note">Follow on Twitch to get a ping the moment we go live.</p>
+            <a class="btn" style="width:100%;justify-content:center" data-href="twitch" target="_blank" rel="noopener"><span data-icon="twitch"></span> Follow</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="divider">
+
+    <!-- ARMORY -->
+    <section id="armory">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <div><span class="kicker">Armory</span><h2>The Main</h2></div>
+        </div>
+        <div class="panel framed armory reveal" id="armory-card">
+          <div class="arm-portrait skeleton"></div><div class="arm-body"></div>
+        </div>
+      </div>
+    </section>
+
+    <hr class="divider">
+
+    <!-- GUIDES -->
+    <section id="guides">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <div><span class="kicker">Guides</span><h2>Shaman, the Kraz way</h2></div>
+          <a href="guides/index.html">All guides →</a>
+        </div>
+        <div class="grid g3">
+          <a class="panel guide-card reveal" href="guides/shaman-leveling.html">
+            <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 20 20 4M14 4h6v6"/></svg></div>
+            <span class="tag">1 – 60</span>
+            <h3>Shaman Leveling</h3>
+            <p class="muted">Talents, totems, rotation and routing — get to 60 fast without dying to every elite.</p>
+            <span class="go">Read guide →</span>
+          </a>
+          <a class="panel guide-card reveal" href="guides/shaman-pvp.html">
+            <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 19 19 5M9 5H5v4M15 19h4v-4M19 5l-5 5M5 19l5-5"/></svg></div>
+            <span class="tag red">PvP</span>
+            <h3>Shaman PvP</h3>
+            <p class="muted">Windfury burst, Earth Shock interrupts, totem placement and how to beat each class.</p>
+            <span class="go">Read guide →</span>
+          </a>
+          <a class="panel guide-card reveal" href="talents.html">
+            <div class="ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="5" r="2"/><circle cx="6" cy="19" r="2"/><circle cx="18" cy="19" r="2"/><path d="M12 7v5M12 12l-6 5M12 12l6 5"/></svg></div>
+            <span class="tag blue">All classes</span>
+            <h3>Talent Calculator</h3>
+            <p class="muted">Up-to-date Forever talent trees for every class, with links to the newest patch data.</p>
+            <span class="go">Open calculator →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <hr class="divider">
+
+    <!-- BLUE TRACKER -->
+    <section id="blue">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <div><span class="kicker">Blue Tracker</span><h2>Latest from Blizzard</h2></div>
+          <div><span class="updated" id="blue-updated"></span> &nbsp; <a href="bluetracker.html">All blue posts →</a></div>
+        </div>
+        <div class="panel reveal"><ul class="blue-list" id="blue-list" data-limit="5"></ul></div>
+      </div>
+    </section>
+
+    <hr class="divider">
+
+    <!-- VIDEOS -->
+    <section id="videos-sec">
+      <div class="wrap">
+        <div class="sec-head reveal">
+          <div><span class="kicker">YouTube</span><h2>Latest videos</h2></div>
+          <a data-href="youtube" target="_blank" rel="noopener">Subscribe →</a>
+        </div>
+        <div class="grid g3" id="videos" data-limit="6"></div>
+      </div>
+    </section>
+
+    <!-- SOCIAL -->
+    <section style="padding-top:20px">
+      <div class="wrap">
+        <div class="socials reveal">
+          <a class="panel social tw" data-href="twitch" target="_blank" rel="noopener"><span data-icon="twitch"></span><div><b>Twitch</b><small>Live streams</small></div></a>
+          <a class="panel social yt" data-href="youtube" target="_blank" rel="noopener"><span data-icon="youtube"></span><div><b>YouTube</b><small>Guides &amp; highlights</small></div></a>
+          <a class="panel social ig" data-href="instagram" target="_blank" rel="noopener"><span data-icon="instagram"></span><div><b>Instagram</b><small>Clips &amp; behind the scenes</small></div></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="site-footer"></div>
+  <script src="assets/js/config.js"></script>
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
