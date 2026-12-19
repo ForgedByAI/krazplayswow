@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-18T20:32:29.027Z",
-  "armoryUpdatedAt": "2026-12-18T16:34:30Z",
+  "updatedAt": "2026-12-19T00:31:23.459Z",
+  "armoryUpdatedAt": "2026-12-19T00:07:52Z",
   "name": "Kraz",
-  "title": "Stone Guard Kraz",
+  "title": "Blood Guard Kraz",
   "level": 60,
   "race": "Orc",
   "className": "Shaman",
@@ -28,11 +28,11 @@
     },
     {
       "k": "Honorable Kills",
-      "v": "3,534"
+      "v": "3,708"
     },
     {
       "k": "PvP Rank",
-      "v": 6
+      "v": 7
     },
     {
       "k": "Talents",
@@ -40,11 +40,11 @@
     },
     {
       "k": "Health",
-      "v": "4,495"
+      "v": "4,210"
     },
     {
       "k": "Mana",
-      "v": "4,390"
+      "v": "4,780"
     }
   ],
   "professions": [
@@ -68,7 +68,7 @@
     },
     {
       "name": "Fishing",
-      "skill": 75,
+      "skill": 86,
       "max": 150,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/136245.jpg"
     },
@@ -94,8 +94,8 @@
     },
     {
       "slot": "Shoulders",
-      "name": "Premier Linked Shoulders",
-      "quality": "RARE",
+      "name": "Pauldrons of the Hollow God",
+      "quality": "EPIC",
       "enchant": ""
     },
     {
@@ -142,8 +142,8 @@
     },
     {
       "slot": "Ring 1",
-      "name": "Blackstone Ring",
-      "quality": "RARE",
+      "name": "Nighthunt Signet",
+      "quality": "EPIC",
       "enchant": ""
     },
     {
@@ -166,9 +166,9 @@
     },
     {
       "slot": "Main Hand",
-      "name": "The Unstoppable Force",
-      "quality": "EPIC",
-      "enchant": "Crusader, Wizard Oil, Windfury 4"
+      "name": "Twin-bladed Axe of the Whale",
+      "quality": "UNCOMMON",
+      "enchant": "Windfury 4"
     },
     {
       "slot": "Ranged",
