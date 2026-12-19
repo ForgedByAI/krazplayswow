@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-19T00:31:20.064Z",
+  "updatedAt": "2026-12-19T12:14:41.319Z",
   "videos": [
+    {
+      "id": "OSwnSyy2gxA",
+      "title": "PvP vs PvE tmog | #krazplayswow on #Twitch",
+      "url": "https://www.youtube.com/watch?v=OSwnSyy2gxA",
+      "thumbnail": "https://i.ytimg.com/vi/OSwnSyy2gxA/hqdefault.jpg",
+      "published": "2026-12-19T11:27:51+00:00"
+    },
+    {
+      "id": "z_bYoAsArzA",
+      "title": "For the Horde | #krazplayswow on #Twitch",
+      "url": "https://www.youtube.com/watch?v=z_bYoAsArzA",
+      "thumbnail": "https://i.ytimg.com/vi/z_bYoAsArzA/hqdefault.jpg",
+      "published": "2026-12-19T10:21:22+00:00"
+    },
     {
       "id": "iOfNPsG-iJQ",
       "title": "Major Discolored Healing Potion - Part 2",
@@ -70,20 +84,6 @@
       "url": "https://www.youtube.com/watch?v=0ceHGt63jnM",
       "thumbnail": "https://i.ytimg.com/vi/0ceHGt63jnM/hqdefault.jpg",
       "published": "2026-12-14T18:57:22+00:00"
-    },
-    {
-      "id": "L7zL_iz4SEI",
-      "title": "when autorun goes wrong... | #krazplayswow on #Twitch",
-      "url": "https://www.youtube.com/watch?v=L7zL_iz4SEI",
-      "thumbnail": "https://i.ytimg.com/vi/L7zL_iz4SEI/hqdefault.jpg",
-      "published": "2026-12-13T20:36:39+00:00"
-    },
-    {
-      "id": "mLUO-wUx2B0",
-      "title": "PvE build it not so bad for PvP too | #krazplayswow on #Twitch",
-      "url": "https://www.youtube.com/watch?v=mLUO-wUx2B0",
-      "thumbnail": "https://i.ytimg.com/vi/mLUO-wUx2B0/hqdefault.jpg",
-      "published": "2026-12-13T14:37:51+00:00"
     }
   ]
 }

@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-19T06:13:24.049Z",
-  "armoryUpdatedAt": "2026-12-19T04:41:18Z",
+  "updatedAt": "2026-12-19T12:14:44.907Z",
+  "armoryUpdatedAt": "2026-12-19T12:09:54Z",
   "name": "Kraz",
   "title": "Blood Guard Kraz",
   "level": 60,
@@ -28,7 +28,7 @@
     },
     {
       "k": "Honorable Kills",
-      "v": "3,708"
+      "v": "3,710"
     },
     {
       "k": "PvP Rank",
@@ -40,7 +40,7 @@
     },
     {
       "k": "Health",
-      "v": "4,210"
+      "v": "4,525"
     },
     {
       "k": "Mana",
@@ -160,15 +160,15 @@
     },
     {
       "slot": "Trinket 2",
-      "name": "Smolderweb's Eye",
+      "name": "Heart of Wyrmthalak",
       "quality": "RARE",
       "enchant": ""
     },
     {
       "slot": "Main Hand",
-      "name": "Twin-bladed Axe of the Whale",
-      "quality": "UNCOMMON",
-      "enchant": "Windfury 4"
+      "name": "Wyr'raendor, the Rotcleaver",
+      "quality": "EPIC",
+      "enchant": "Crusader, Windfury 4"
     },
     {
       "slot": "Ranged",
