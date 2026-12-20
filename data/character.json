@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-20T14:33:33.366Z",
-  "armoryUpdatedAt": "2026-12-20T07:52:37Z",
+  "updatedAt": "2026-12-20T19:20:52.228Z",
+  "armoryUpdatedAt": "2026-12-20T17:27:51Z",
   "name": "Kraz",
-  "title": "Blood Guard Kraz",
+  "title": "Legionnaire Kraz",
   "level": 60,
   "race": "Orc",
   "className": "Shaman",
@@ -28,11 +28,11 @@
     },
     {
       "k": "Honorable Kills",
-      "v": "3,833"
+      "v": "3,976"
     },
     {
       "k": "PvP Rank",
-      "v": 7
+      "v": 8
     },
     {
       "k": "Talents",
@@ -40,45 +40,14 @@
     },
     {
       "k": "Health",
-      "v": "4,525"
+      "v": "4,690"
     },
     {
       "k": "Mana",
-      "v": "4,780"
+      "v": "4,750"
     }
   ],
-  "professions": [
-    {
-      "name": "Enchanting",
-      "skill": 277,
-      "max": 300,
-      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/136244.jpg"
-    },
-    {
-      "name": "Alchemy",
-      "skill": 300,
-      "max": 300,
-      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/136240.jpg"
-    },
-    {
-      "name": "Cooking",
-      "skill": 18,
-      "max": 75,
-      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133971.jpg"
-    },
-    {
-      "name": "Fishing",
-      "skill": 86,
-      "max": 150,
-      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/136245.jpg"
-    },
-    {
-      "name": "First Aid",
-      "skill": 66,
-      "max": 150,
-      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135966.jpg"
-    }
-  ],
+  "professions": [],
   "equipment": [
     {
       "slot": "Head",
@@ -112,8 +81,8 @@
     },
     {
       "slot": "Wrist",
-      "name": "Bands of The Five Thunders",
-      "quality": "RARE",
+      "name": "Premier Legionnaire's Linked Bracers",
+      "quality": "EPIC",
       "enchant": "Strength +7"
     },
     {
