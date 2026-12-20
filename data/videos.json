@@ -1,6 +1,13 @@
 {
-  "updatedAt": "2026-12-20T19:20:39.787Z",
+  "updatedAt": "2026-12-20T23:35:12.257Z",
   "videos": [
+    {
+      "id": "vFdp54Filtk",
+      "title": "Rank 14 I'm coming for you | #krazplayswow on #Twitch",
+      "url": "https://www.youtube.com/watch?v=vFdp54Filtk",
+      "thumbnail": "https://i.ytimg.com/vi/vFdp54Filtk/hqdefault.jpg",
+      "published": "2026-12-20T20:15:52+00:00"
+    },
     {
       "id": "yfAz3ZACyH0",
       "title": "Shaman Kills Hunter and Druid (1 vs 2) | #krazplayswow on #Twitch",
@@ -77,13 +84,6 @@
       "url": "https://www.youtube.com/watch?v=Xzu6exNvejw",
       "thumbnail": "https://i.ytimg.com/vi/Xzu6exNvejw/hqdefault.jpg",
       "published": "2026-12-15T18:46:51+00:00"
-    },
-    {
-      "id": "pY2ZkaV-ilI",
-      "title": "in the middle of a war | #krazplayswow on #Twitch",
-      "url": "https://www.youtube.com/watch?v=pY2ZkaV-ilI",
-      "thumbnail": "https://i.ytimg.com/vi/pY2ZkaV-ilI/hqdefault.jpg",
-      "published": "2026-12-15T18:38:05+00:00"
     }
   ]
 }

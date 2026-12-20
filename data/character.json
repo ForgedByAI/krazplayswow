@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T19:20:52.228Z",
+  "updatedAt": "2026-12-20T23:35:15.602Z",
   "armoryUpdatedAt": "2026-12-20T17:27:51Z",
   "name": "Kraz",
   "title": "Legionnaire Kraz",
@@ -47,7 +47,38 @@
       "v": "4,750"
     }
   ],
-  "professions": [],
+  "professions": [
+    {
+      "name": "Enchanting",
+      "skill": 278,
+      "max": 300,
+      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/136244.jpg"
+    },
+    {
+      "name": "Alchemy",
+      "skill": 300,
+      "max": 300,
+      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/136240.jpg"
+    },
+    {
+      "name": "Cooking",
+      "skill": 18,
+      "max": 75,
+      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/133971.jpg"
+    },
+    {
+      "name": "Fishing",
+      "skill": 86,
+      "max": 150,
+      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/136245.jpg"
+    },
+    {
+      "name": "First Aid",
+      "skill": 66,
+      "max": 150,
+      "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/135966.jpg"
+    }
+  ],
   "equipment": [
     {
       "slot": "Head",
