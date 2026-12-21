@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-21T15:25:06.479Z",
+  "updatedAt": "2026-12-21T23:01:56.522Z",
   "videos": [
+    {
+      "id": "MLuFYCCVrB8",
+      "title": "berserking is the truth | #krazplayswow on #Twitch",
+      "url": "https://www.youtube.com/watch?v=MLuFYCCVrB8",
+      "thumbnail": "https://i.ytimg.com/vi/MLuFYCCVrB8/hqdefault.jpg",
+      "published": "2026-12-21T20:45:13+00:00"
+    },
+    {
+      "id": "JAIEntypl10",
+      "title": "waiting 20 min que for 5 min AB win lol | #krazplayswow on #Twitch",
+      "url": "https://www.youtube.com/watch?v=JAIEntypl10",
+      "thumbnail": "https://i.ytimg.com/vi/JAIEntypl10/hqdefault.jpg",
+      "published": "2026-12-21T18:16:47+00:00"
+    },
     {
       "id": "vFdp54Filtk",
       "title": "Rank 14 I'm coming for you | #krazplayswow on #Twitch",
@@ -70,20 +84,6 @@
       "url": "https://www.youtube.com/watch?v=TE7hkKIQw_A",
       "thumbnail": "https://i.ytimg.com/vi/TE7hkKIQw_A/hqdefault.jpg",
       "published": "2026-12-16T04:19:28+00:00"
-    },
-    {
-      "id": "1KDnEGmnETI",
-      "title": "Shaman vs Feral Druid | #krazplayswow on #Twitch",
-      "url": "https://www.youtube.com/watch?v=1KDnEGmnETI",
-      "thumbnail": "https://i.ytimg.com/vi/1KDnEGmnETI/hqdefault.jpg",
-      "published": "2026-12-15T19:29:40+00:00"
-    },
-    {
-      "id": "Xzu6exNvejw",
-      "title": "Sector cleared, FOR THE HORDE | #krazplayswow on #Twitch",
-      "url": "https://www.youtube.com/watch?v=Xzu6exNvejw",
-      "thumbnail": "https://i.ytimg.com/vi/Xzu6exNvejw/hqdefault.jpg",
-      "published": "2026-12-15T18:46:51+00:00"
     }
   ]
 }

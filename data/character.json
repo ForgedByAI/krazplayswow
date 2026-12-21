@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-21T15:25:09.698Z",
-  "armoryUpdatedAt": "2026-12-21T14:31:42Z",
+  "updatedAt": "2026-12-21T23:01:59.995Z",
+  "armoryUpdatedAt": "2026-12-21T21:26:17Z",
   "name": "Kraz",
   "title": "Legionnaire Kraz",
   "level": 60,
@@ -28,7 +28,7 @@
     },
     {
       "k": "Honorable Kills",
-      "v": "3,976"
+      "v": "4,179"
     },
     {
       "k": "PvP Rank",
@@ -68,7 +68,7 @@
     },
     {
       "name": "Fishing",
-      "skill": 86,
+      "skill": 110,
       "max": 150,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/136245.jpg"
     },
@@ -168,7 +168,7 @@
       "slot": "Main Hand",
       "name": "Wyr'raendor, the Rotcleaver",
       "quality": "EPIC",
-      "enchant": "Crusader, Windfury 4"
+      "enchant": "Crusader, Wizard Oil, Windfury 4"
     },
     {
       "slot": "Ranged",
