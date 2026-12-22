@@ -1,6 +1,41 @@
 {
-  "updatedAt": "2026-12-22T11:38:11.599Z",
+  "updatedAt": "2026-12-22T19:21:01.392Z",
   "videos": [
+    {
+      "id": "0mQQI12L_XQ",
+      "title": "Rank 14 Grind | Enhancement Shaman | WoW Forever EU - PvP Ruleset",
+      "url": "https://www.youtube.com/watch?v=0mQQI12L_XQ",
+      "thumbnail": "https://i.ytimg.com/vi/0mQQI12L_XQ/hqdefault.jpg",
+      "published": "2026-12-22T15:42:16+00:00"
+    },
+    {
+      "id": "yWhK6H-C36s",
+      "title": "almost lost 2 rows of buffs/consums | #krazplayswow on #Twitch",
+      "url": "https://www.youtube.com/watch?v=yWhK6H-C36s",
+      "thumbnail": "https://i.ytimg.com/vi/yWhK6H-C36s/hqdefault.jpg",
+      "published": "2026-12-22T18:05:33+00:00"
+    },
+    {
+      "id": "eD58ZF3f-Ss",
+      "title": "first BD raid and this dropped | #krazplayswow on #Twitch",
+      "url": "https://www.youtube.com/watch?v=eD58ZF3f-Ss",
+      "thumbnail": "https://i.ytimg.com/vi/eD58ZF3f-Ss/hqdefault.jpg",
+      "published": "2026-12-22T15:27:12+00:00"
+    },
+    {
+      "id": "PsKvhfRivIs",
+      "title": "Barrow Deeps Run - Enhancement Shaman 60",
+      "url": "https://www.youtube.com/watch?v=PsKvhfRivIs",
+      "thumbnail": "https://i.ytimg.com/vi/PsKvhfRivIs/hqdefault.jpg",
+      "published": "2026-12-22T11:09:38+00:00"
+    },
+    {
+      "id": "N-mAgxABlHo",
+      "title": "mages won again... | #krazplayswow on #Twitch",
+      "url": "https://www.youtube.com/watch?v=N-mAgxABlHo",
+      "thumbnail": "https://i.ytimg.com/vi/N-mAgxABlHo/hqdefault.jpg",
+      "published": "2026-12-22T12:56:01+00:00"
+    },
     {
       "id": "MLuFYCCVrB8",
       "title": "berserking is the truth | #krazplayswow on #Twitch",
@@ -49,41 +84,6 @@
       "url": "https://www.youtube.com/watch?v=z_bYoAsArzA",
       "thumbnail": "https://i.ytimg.com/vi/z_bYoAsArzA/hqdefault.jpg",
       "published": "2026-12-19T10:21:22+00:00"
-    },
-    {
-      "id": "iOfNPsG-iJQ",
-      "title": "Major Discolored Healing Potion - Part 2",
-      "url": "https://www.youtube.com/watch?v=iOfNPsG-iJQ",
-      "thumbnail": "https://i.ytimg.com/vi/iOfNPsG-iJQ/hqdefault.jpg",
-      "published": "2026-12-18T16:39:52+00:00"
-    },
-    {
-      "id": "9iZFl2q_f8g",
-      "title": "80 Gold/Hour SOLO Enhancement Shaman Farm - WoW Forever Gold Guide",
-      "url": "https://www.youtube.com/watch?v=9iZFl2q_f8g",
-      "thumbnail": "https://i.ytimg.com/vi/9iZFl2q_f8g/hqdefault.jpg",
-      "published": "2026-12-18T16:39:26+00:00"
-    },
-    {
-      "id": "58v8QklRSFw",
-      "title": "How you can heal yourself with 4k instant as a shaman 🔥 #worldofwarcraft #krazplayswow",
-      "url": "https://www.youtube.com/watch?v=58v8QklRSFw",
-      "thumbnail": "https://i.ytimg.com/vi/58v8QklRSFw/hqdefault.jpg",
-      "published": "2026-12-17T12:22:34+00:00"
-    },
-    {
-      "id": "sw-xjVkuYnU",
-      "title": "locks must hate me | #krazplayswow on #Twitch",
-      "url": "https://www.youtube.com/watch?v=sw-xjVkuYnU",
-      "thumbnail": "https://i.ytimg.com/vi/sw-xjVkuYnU/hqdefault.jpg",
-      "published": "2026-12-16T07:58:17+00:00"
-    },
-    {
-      "id": "TE7hkKIQw_A",
-      "title": "1vs2 turns into 2vs2 and guess who won? Gj SPriest | #krazplayswow on #Twitch",
-      "url": "https://www.youtube.com/watch?v=TE7hkKIQw_A",
-      "thumbnail": "https://i.ytimg.com/vi/TE7hkKIQw_A/hqdefault.jpg",
-      "published": "2026-12-16T04:19:28+00:00"
     }
   ]
 }

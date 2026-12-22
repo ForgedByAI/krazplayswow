@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-22T11:38:15.159Z",
-  "armoryUpdatedAt": "2026-12-22T06:34:13Z",
+  "updatedAt": "2026-12-22T19:21:04.931Z",
+  "armoryUpdatedAt": "2026-12-22T18:31:06Z",
   "name": "Kraz",
   "title": "Legionnaire Kraz",
   "level": 60,
@@ -28,7 +28,7 @@
     },
     {
       "k": "Honorable Kills",
-      "v": "4,179"
+      "v": "4,181"
     },
     {
       "k": "PvP Rank",
@@ -40,11 +40,11 @@
     },
     {
       "k": "Health",
-      "v": "4,690"
+      "v": "4,720"
     },
     {
       "k": "Mana",
-      "v": "4,750"
+      "v": "4,585"
     }
   ],
   "professions": [
@@ -84,7 +84,7 @@
       "slot": "Head",
       "name": "Black Dragonscale Helm",
       "quality": "EPIC",
-      "enchant": "Attack Speed +1%"
+      "enchant": "Haste +1%"
     },
     {
       "slot": "Neck",
@@ -118,7 +118,7 @@
     },
     {
       "slot": "Hands",
-      "name": "Fists of The Five Thunders",
+      "name": "Gemcutter's Grips",
       "quality": "EPIC",
       "enchant": "Haste +1%"
     },
@@ -154,7 +154,7 @@
     },
     {
       "slot": "Trinket 1",
-      "name": "Blackhand's Breadth",
+      "name": "Bolt's Charged Eyeball",
       "quality": "RARE",
       "enchant": ""
     },
@@ -168,7 +168,7 @@
       "slot": "Main Hand",
       "name": "Wyr'raendor, the Rotcleaver",
       "quality": "EPIC",
-      "enchant": "Crusader, Windfury 4"
+      "enchant": "Crusader, Wizard Oil, Windfury 4"
     },
     {
       "slot": "Ranged",
