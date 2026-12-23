@@ -1,6 +1,13 @@
 {
-  "updatedAt": "2026-12-23T00:30:36.734Z",
+  "updatedAt": "2026-12-23T14:58:30.734Z",
   "videos": [
+    {
+      "id": "NoOxe15jjrM",
+      "title": "Starting with the Weekly, Hyjal later| Enhancement Shaman | WoW Forever EU - PvP Ruleset",
+      "url": "https://www.youtube.com/watch?v=NoOxe15jjrM",
+      "thumbnail": "https://i.ytimg.com/vi/NoOxe15jjrM/hqdefault.jpg",
+      "published": "2026-12-23T05:04:35+00:00"
+    },
     {
       "id": "0mQQI12L_XQ",
       "title": "Rank 14 Grind | Enhancement Shaman | WoW Forever EU - PvP Ruleset",
@@ -77,13 +84,6 @@
       "url": "https://www.youtube.com/watch?v=OSwnSyy2gxA",
       "thumbnail": "https://i.ytimg.com/vi/OSwnSyy2gxA/hqdefault.jpg",
       "published": "2026-12-19T11:27:51+00:00"
-    },
-    {
-      "id": "z_bYoAsArzA",
-      "title": "For the Horde | #krazplayswow on #Twitch",
-      "url": "https://www.youtube.com/watch?v=z_bYoAsArzA",
-      "thumbnail": "https://i.ytimg.com/vi/z_bYoAsArzA/hqdefault.jpg",
-      "published": "2026-12-19T10:21:22+00:00"
     }
   ]
 }
