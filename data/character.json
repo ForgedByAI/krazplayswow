@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-22T19:21:04.931Z",
-  "armoryUpdatedAt": "2026-12-22T18:31:06Z",
+  "updatedAt": "2026-12-23T00:30:40.497Z",
+  "armoryUpdatedAt": "2026-12-22T20:10:06Z",
   "name": "Kraz",
   "title": "Legionnaire Kraz",
   "level": 60,
@@ -28,7 +28,7 @@
     },
     {
       "k": "Honorable Kills",
-      "v": "4,181"
+      "v": "4,307"
     },
     {
       "k": "PvP Rank",
@@ -168,7 +168,7 @@
       "slot": "Main Hand",
       "name": "Wyr'raendor, the Rotcleaver",
       "quality": "EPIC",
-      "enchant": "Crusader, Wizard Oil, Windfury 4"
+      "enchant": "Crusader, Windfury 4"
     },
     {
       "slot": "Ranged",
