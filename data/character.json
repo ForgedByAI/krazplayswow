@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-23T14:58:34.247Z",
-  "armoryUpdatedAt": "2026-12-22T20:10:06Z",
+  "updatedAt": "2026-12-23T20:43:16.178Z",
+  "armoryUpdatedAt": "2026-12-23T19:45:56Z",
   "name": "Kraz",
-  "title": "Legionnaire Kraz",
+  "title": "Centurion Kraz",
   "level": 60,
   "race": "Orc",
   "className": "Shaman",
@@ -28,11 +28,11 @@
     },
     {
       "k": "Honorable Kills",
-      "v": "4,307"
+      "v": "4,339"
     },
     {
       "k": "PvP Rank",
-      "v": 8
+      "v": 9
     },
     {
       "k": "Talents",
@@ -40,11 +40,11 @@
     },
     {
       "k": "Health",
-      "v": "4,720"
+      "v": "4,795"
     },
     {
       "k": "Mana",
-      "v": "4,585"
+      "v": "4,660"
     }
   ],
   "professions": [
@@ -136,8 +136,8 @@
     },
     {
       "slot": "Feet",
-      "name": "Premier Linked Greaves",
-      "quality": "RARE",
+      "name": "Premier Centurion's Linked Boots",
+      "quality": "EPIC",
       "enchant": "Speed Increase"
     },
     {
