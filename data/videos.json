@@ -1,19 +1,26 @@
 {
-  "updatedAt": "2026-12-24T01:29:12.181Z",
+  "updatedAt": "2026-12-24T08:53:17.398Z",
   "videos": [
+    {
+      "id": "IA02c-BSdqM",
+      "title": "Barrow Deep Guid Run | Top DPS Enhancement Shaman | WoW Forever EU - PvP Ruleset",
+      "url": "https://www.youtube.com/watch?v=IA02c-BSdqM",
+      "thumbnail": "https://i.ytimg.com/vi/IA02c-BSdqM/hqdefault.jpg",
+      "published": "2026-12-24T08:06:33+00:00"
+    },
+    {
+      "id": "NoOxe15jjrM",
+      "title": "Starting with the Weekly, Hyjal later| Enhancement Shaman | WoW Forever EU - PvP Ruleset",
+      "url": "https://www.youtube.com/watch?v=NoOxe15jjrM",
+      "thumbnail": "https://i.ytimg.com/vi/NoOxe15jjrM/hqdefault.jpg",
+      "published": "2026-12-24T03:21:08+00:00"
+    },
     {
       "id": "LbS8ClGJtR4",
       "title": "Barrow Deep Guid Run | Top DPS Enhancement Shaman | WoW Forever EU - PvP Ruleset",
       "url": "https://www.youtube.com/watch?v=LbS8ClGJtR4",
       "thumbnail": "https://i.ytimg.com/vi/LbS8ClGJtR4/hqdefault.jpg",
       "published": "2026-12-23T20:52:15+00:00"
-    },
-    {
-      "id": "IA02c-BSdqM",
-      "title": "Barrow Deep Guid Run | Top DPS Enhancement Shaman | WoW Forever EU - PvP Ruleset",
-      "url": "https://www.youtube.com/watch?v=IA02c-BSdqM",
-      "thumbnail": "https://i.ytimg.com/vi/IA02c-BSdqM/hqdefault.jpg",
-      "published": "2026-12-23T19:50:29+00:00"
     },
     {
       "id": "k19MicEbIpA",
@@ -35,13 +42,6 @@
       "url": "https://www.youtube.com/watch?v=EDsC0TFi6xk",
       "thumbnail": "https://i.ytimg.com/vi/EDsC0TFi6xk/hqdefault.jpg",
       "published": "2026-12-23T18:43:24+00:00"
-    },
-    {
-      "id": "NoOxe15jjrM",
-      "title": "Starting with the Weekly, Hyjal later| Enhancement Shaman | WoW Forever EU - PvP Ruleset",
-      "url": "https://www.youtube.com/watch?v=NoOxe15jjrM",
-      "thumbnail": "https://i.ytimg.com/vi/NoOxe15jjrM/hqdefault.jpg",
-      "published": "2026-12-23T05:04:35+00:00"
     },
     {
       "id": "0mQQI12L_XQ",
