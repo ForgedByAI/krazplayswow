@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-23T20:43:16.178Z",
-  "armoryUpdatedAt": "2026-12-23T19:45:56Z",
+  "updatedAt": "2026-12-24T01:29:15.610Z",
+  "armoryUpdatedAt": "2026-12-23T22:16Z",
   "name": "Kraz",
   "title": "Centurion Kraz",
   "level": 60,
@@ -40,11 +40,11 @@
     },
     {
       "k": "Health",
-      "v": "4,795"
+      "v": "—"
     },
     {
       "k": "Mana",
-      "v": "4,660"
+      "v": "—"
     }
   ],
   "professions": [
@@ -124,8 +124,8 @@
     },
     {
       "slot": "Waist",
-      "name": "Girdle of The Five Thunders",
-      "quality": "RARE",
+      "name": "Lover's Guile",
+      "quality": "EPIC",
       "enchant": ""
     },
     {

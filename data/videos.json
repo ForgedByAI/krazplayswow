@@ -1,6 +1,13 @@
 {
-  "updatedAt": "2026-12-23T20:43:12.798Z",
+  "updatedAt": "2026-12-24T01:29:12.181Z",
   "videos": [
+    {
+      "id": "LbS8ClGJtR4",
+      "title": "Barrow Deep Guid Run | Top DPS Enhancement Shaman | WoW Forever EU - PvP Ruleset",
+      "url": "https://www.youtube.com/watch?v=LbS8ClGJtR4",
+      "thumbnail": "https://i.ytimg.com/vi/LbS8ClGJtR4/hqdefault.jpg",
+      "published": "2026-12-23T20:52:15+00:00"
+    },
     {
       "id": "IA02c-BSdqM",
       "title": "Barrow Deep Guid Run | Top DPS Enhancement Shaman | WoW Forever EU - PvP Ruleset",
@@ -14,13 +21,6 @@
       "url": "https://www.youtube.com/watch?v=k19MicEbIpA",
       "thumbnail": "https://i.ytimg.com/vi/k19MicEbIpA/hqdefault.jpg",
       "published": "2026-12-23T19:58:56+00:00"
-    },
-    {
-      "id": "LbS8ClGJtR4",
-      "title": "Barrow Deep Guid Run | Top DPS Enhancement Shaman | WoW Forever EU - PvP Ruleset",
-      "url": "https://www.youtube.com/watch?v=LbS8ClGJtR4",
-      "thumbnail": "https://i.ytimg.com/vi/LbS8ClGJtR4/hqdefault.jpg",
-      "published": "2026-12-23T18:36:02+00:00"
     },
     {
       "id": "TE-8sjmhRHU",
