@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-24T16:30:51.805Z",
+  "updatedAt": "2026-12-24T21:59:36.731Z",
   "videos": [
+    {
+      "id": "1LFRApPj_IY",
+      "title": "when you complain about your Sham and then this happens :D | #krazplayswow on #Twitch",
+      "url": "https://www.youtube.com/watch?v=1LFRApPj_IY",
+      "thumbnail": "https://i.ytimg.com/vi/1LFRApPj_IY/hqdefault.jpg",
+      "published": "2026-12-24T21:30:44+00:00"
+    },
+    {
+      "id": "pD5mqkE8Sw4",
+      "title": "WSG Bodyguard | #krazplayswow on #Twitch",
+      "url": "https://www.youtube.com/watch?v=pD5mqkE8Sw4",
+      "thumbnail": "https://i.ytimg.com/vi/pD5mqkE8Sw4/hqdefault.jpg",
+      "published": "2026-12-24T18:57:47+00:00"
+    },
     {
       "id": "gJMkg26auZE",
       "title": "what kind of mindset is this??? | #krazplayswow on #Twitch",
@@ -70,20 +84,6 @@
       "url": "https://www.youtube.com/watch?v=PsKvhfRivIs",
       "thumbnail": "https://i.ytimg.com/vi/PsKvhfRivIs/hqdefault.jpg",
       "published": "2026-12-22T20:01:41+00:00"
-    },
-    {
-      "id": "yWhK6H-C36s",
-      "title": "almost lost 2 rows of buffs/consums | #krazplayswow on #Twitch",
-      "url": "https://www.youtube.com/watch?v=yWhK6H-C36s",
-      "thumbnail": "https://i.ytimg.com/vi/yWhK6H-C36s/hqdefault.jpg",
-      "published": "2026-12-22T18:05:33+00:00"
-    },
-    {
-      "id": "eD58ZF3f-Ss",
-      "title": "first BD raid and this dropped | #krazplayswow on #Twitch",
-      "url": "https://www.youtube.com/watch?v=eD58ZF3f-Ss",
-      "thumbnail": "https://i.ytimg.com/vi/eD58ZF3f-Ss/hqdefault.jpg",
-      "published": "2026-12-22T15:27:12+00:00"
     }
   ]
 }
