@@ -1,12 +1,26 @@
 {
-  "updatedAt": "2026-12-24T08:53:17.398Z",
+  "updatedAt": "2026-12-24T16:30:51.805Z",
   "videos": [
     {
-      "id": "IA02c-BSdqM",
-      "title": "Barrow Deep Guid Run | Top DPS Enhancement Shaman | WoW Forever EU - PvP Ruleset",
-      "url": "https://www.youtube.com/watch?v=IA02c-BSdqM",
-      "thumbnail": "https://i.ytimg.com/vi/IA02c-BSdqM/hqdefault.jpg",
-      "published": "2026-12-24T08:06:33+00:00"
+      "id": "gJMkg26auZE",
+      "title": "what kind of mindset is this??? | #krazplayswow on #Twitch",
+      "url": "https://www.youtube.com/watch?v=gJMkg26auZE",
+      "thumbnail": "https://i.ytimg.com/vi/gJMkg26auZE/hqdefault.jpg",
+      "published": "2026-12-24T16:02:51+00:00"
+    },
+    {
+      "id": "966t28PAU4g",
+      "title": "Rank 14 Grind | Rank 9 Enhancement Shaman PvP | WoW Forever EU - PvP Ruleset",
+      "url": "https://www.youtube.com/watch?v=966t28PAU4g",
+      "thumbnail": "https://i.ytimg.com/vi/966t28PAU4g/hqdefault.jpg",
+      "published": "2026-12-24T15:12:16+00:00"
+    },
+    {
+      "id": "mIlDZ8wVIzE",
+      "title": "Rank 14 Grind | Rank 9 Enhancement Shaman PvP | WoW Forever EU - PvP Ruleset",
+      "url": "https://www.youtube.com/watch?v=mIlDZ8wVIzE",
+      "thumbnail": "https://i.ytimg.com/vi/mIlDZ8wVIzE/hqdefault.jpg",
+      "published": "2026-12-24T11:17:26+00:00"
     },
     {
       "id": "NoOxe15jjrM",
@@ -70,20 +84,6 @@
       "url": "https://www.youtube.com/watch?v=eD58ZF3f-Ss",
       "thumbnail": "https://i.ytimg.com/vi/eD58ZF3f-Ss/hqdefault.jpg",
       "published": "2026-12-22T15:27:12+00:00"
-    },
-    {
-      "id": "N-mAgxABlHo",
-      "title": "mages won again... | #krazplayswow on #Twitch",
-      "url": "https://www.youtube.com/watch?v=N-mAgxABlHo",
-      "thumbnail": "https://i.ytimg.com/vi/N-mAgxABlHo/hqdefault.jpg",
-      "published": "2026-12-22T12:56:01+00:00"
-    },
-    {
-      "id": "MLuFYCCVrB8",
-      "title": "berserking is the truth | #krazplayswow on #Twitch",
-      "url": "https://www.youtube.com/watch?v=MLuFYCCVrB8",
-      "thumbnail": "https://i.ytimg.com/vi/MLuFYCCVrB8/hqdefault.jpg",
-      "published": "2026-12-21T20:45:13+00:00"
     }
   ]
 }

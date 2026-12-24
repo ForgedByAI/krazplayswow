@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-24T08:53:20.959Z",
-  "armoryUpdatedAt": "2026-12-23T22:16Z",
+  "updatedAt": "2026-12-24T16:30:55.372Z",
+  "armoryUpdatedAt": "2026-12-24T15:09:55Z",
   "name": "Kraz",
   "title": "Centurion Kraz",
   "level": 60,
@@ -28,7 +28,7 @@
     },
     {
       "k": "Honorable Kills",
-      "v": "4,339"
+      "v": "4,598"
     },
     {
       "k": "PvP Rank",
@@ -40,11 +40,11 @@
     },
     {
       "k": "Health",
-      "v": "—"
+      "v": "4,870"
     },
     {
       "k": "Mana",
-      "v": "—"
+      "v": "4,495"
     }
   ],
   "professions": [
