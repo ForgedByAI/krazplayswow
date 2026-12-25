@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-25T17:46:40.874Z",
+  "updatedAt": "2026-12-25T22:57:03.946Z",
   "videos": [
+    {
+      "id": "1ygKKWhVRfE",
+      "title": "Shaman Security Services | #krazplayswow on #Twitch",
+      "url": "https://www.youtube.com/watch?v=1ygKKWhVRfE",
+      "thumbnail": "https://i.ytimg.com/vi/1ygKKWhVRfE/hqdefault.jpg",
+      "published": "2026-12-25T19:43:13+00:00"
+    },
+    {
+      "id": "966t28PAU4g",
+      "title": "Birthday Stream | Rank 9 Enhancement Shaman (874 gs) | WoW Forever EU - PvP Ruleset",
+      "url": "https://www.youtube.com/watch?v=966t28PAU4g",
+      "thumbnail": "https://i.ytimg.com/vi/966t28PAU4g/hqdefault.jpg",
+      "published": "2026-12-25T19:17:57+00:00"
+    },
     {
       "id": "jJ8WeCXKpvY",
       "title": "WoW Forever Addons: 30+ Must-Have Addons I Actually Use (Full UI Guide)",
@@ -14,13 +28,6 @@
       "url": "https://www.youtube.com/watch?v=W4pxqEXwAu0",
       "thumbnail": "https://i.ytimg.com/vi/W4pxqEXwAu0/hqdefault.jpg",
       "published": "2026-12-25T13:14:00+00:00"
-    },
-    {
-      "id": "966t28PAU4g",
-      "title": "Birthday Stream | Rank 9 Enhancement Shaman (874 gs) | WoW Forever EU - PvP Ruleset",
-      "url": "https://www.youtube.com/watch?v=966t28PAU4g",
-      "thumbnail": "https://i.ytimg.com/vi/966t28PAU4g/hqdefault.jpg",
-      "published": "2026-12-24T15:12:16+00:00"
     },
     {
       "id": "6T-RqdhFTLo",
@@ -77,13 +84,6 @@
       "url": "https://www.youtube.com/watch?v=NoOxe15jjrM",
       "thumbnail": "https://i.ytimg.com/vi/NoOxe15jjrM/hqdefault.jpg",
       "published": "2026-12-24T03:21:08+00:00"
-    },
-    {
-      "id": "LbS8ClGJtR4",
-      "title": "Barrow Deep Guid Run | Top DPS Enhancement Shaman | WoW Forever EU - PvP Ruleset",
-      "url": "https://www.youtube.com/watch?v=LbS8ClGJtR4",
-      "thumbnail": "https://i.ytimg.com/vi/LbS8ClGJtR4/hqdefault.jpg",
-      "published": "2026-12-23T20:52:15+00:00"
     }
   ]
 }
