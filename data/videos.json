@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-25T10:35:04.708Z",
+  "updatedAt": "2026-12-25T17:46:40.874Z",
   "videos": [
+    {
+      "id": "jJ8WeCXKpvY",
+      "title": "WoW Forever Addons: 30+ Must-Have Addons I Actually Use (Full UI Guide)",
+      "url": "https://www.youtube.com/watch?v=jJ8WeCXKpvY",
+      "thumbnail": "https://i.ytimg.com/vi/jJ8WeCXKpvY/hqdefault.jpg",
+      "published": "2026-12-25T13:40:58+00:00"
+    },
+    {
+      "id": "W4pxqEXwAu0",
+      "title": "Birthday Stream | Rank 9 Enhancement Shaman (874 gs) | WoW Forever EU - PvP Ruleset",
+      "url": "https://www.youtube.com/watch?v=W4pxqEXwAu0",
+      "thumbnail": "https://i.ytimg.com/vi/W4pxqEXwAu0/hqdefault.jpg",
+      "published": "2026-12-25T13:14:00+00:00"
+    },
     {
       "id": "966t28PAU4g",
       "title": "Birthday Stream | Rank 9 Enhancement Shaman (874 gs) | WoW Forever EU - PvP Ruleset",
@@ -70,20 +84,6 @@
       "url": "https://www.youtube.com/watch?v=LbS8ClGJtR4",
       "thumbnail": "https://i.ytimg.com/vi/LbS8ClGJtR4/hqdefault.jpg",
       "published": "2026-12-23T20:52:15+00:00"
-    },
-    {
-      "id": "k19MicEbIpA",
-      "title": "got the biggest mace in the game for tmog | #krazplayswow on #Twitch",
-      "url": "https://www.youtube.com/watch?v=k19MicEbIpA",
-      "thumbnail": "https://i.ytimg.com/vi/k19MicEbIpA/hqdefault.jpg",
-      "published": "2026-12-23T19:58:56+00:00"
-    },
-    {
-      "id": "TE-8sjmhRHU",
-      "title": "Week 8 PvP Quest Done Right | #krazplayswow on #Twitch",
-      "url": "https://www.youtube.com/watch?v=TE-8sjmhRHU",
-      "thumbnail": "https://i.ytimg.com/vi/TE-8sjmhRHU/hqdefault.jpg",
-      "published": "2026-12-23T18:43:42+00:00"
     }
   ]
 }
