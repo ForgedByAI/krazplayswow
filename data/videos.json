@@ -1,6 +1,41 @@
 {
-  "updatedAt": "2026-12-24T21:59:36.731Z",
+  "updatedAt": "2026-12-25T10:35:04.708Z",
   "videos": [
+    {
+      "id": "966t28PAU4g",
+      "title": "Birthday Stream | Rank 9 Enhancement Shaman (874 gs) | WoW Forever EU - PvP Ruleset",
+      "url": "https://www.youtube.com/watch?v=966t28PAU4g",
+      "thumbnail": "https://i.ytimg.com/vi/966t28PAU4g/hqdefault.jpg",
+      "published": "2026-12-24T15:12:16+00:00"
+    },
+    {
+      "id": "6T-RqdhFTLo",
+      "title": "I love playing WoW Forever ❤️ #worldofwarcraft #krazplayswow #wowforever",
+      "url": "https://www.youtube.com/watch?v=6T-RqdhFTLo",
+      "thumbnail": "https://i.ytimg.com/vi/6T-RqdhFTLo/hqdefault.jpg",
+      "published": "2026-12-25T06:35:49+00:00"
+    },
+    {
+      "id": "jBLtP-0ut1c",
+      "title": "Shaman VS Warrior | #krazplayswow on #Twitch",
+      "url": "https://www.youtube.com/watch?v=jBLtP-0ut1c",
+      "thumbnail": "https://i.ytimg.com/vi/jBLtP-0ut1c/hqdefault.jpg",
+      "published": "2026-12-25T05:36:32+00:00"
+    },
+    {
+      "id": "GX6mEmo-dD8",
+      "title": "If you need FC protector...inv me in-game | #krazplayswow on #Twitch",
+      "url": "https://www.youtube.com/watch?v=GX6mEmo-dD8",
+      "thumbnail": "https://i.ytimg.com/vi/GX6mEmo-dD8/hqdefault.jpg",
+      "published": "2026-12-24T22:52:16+00:00"
+    },
+    {
+      "id": "mIlDZ8wVIzE",
+      "title": "Rank 14 Grind | Rank 9 Enhancement Shaman PvP | WoW Forever EU - PvP Ruleset",
+      "url": "https://www.youtube.com/watch?v=mIlDZ8wVIzE",
+      "thumbnail": "https://i.ytimg.com/vi/mIlDZ8wVIzE/hqdefault.jpg",
+      "published": "2026-12-24T22:20:28+00:00"
+    },
     {
       "id": "1LFRApPj_IY",
       "title": "when you complain about your Sham and then this happens :D | #krazplayswow on #Twitch",
@@ -21,20 +56,6 @@
       "url": "https://www.youtube.com/watch?v=gJMkg26auZE",
       "thumbnail": "https://i.ytimg.com/vi/gJMkg26auZE/hqdefault.jpg",
       "published": "2026-12-24T16:02:51+00:00"
-    },
-    {
-      "id": "966t28PAU4g",
-      "title": "Rank 14 Grind | Rank 9 Enhancement Shaman PvP | WoW Forever EU - PvP Ruleset",
-      "url": "https://www.youtube.com/watch?v=966t28PAU4g",
-      "thumbnail": "https://i.ytimg.com/vi/966t28PAU4g/hqdefault.jpg",
-      "published": "2026-12-24T15:12:16+00:00"
-    },
-    {
-      "id": "mIlDZ8wVIzE",
-      "title": "Rank 14 Grind | Rank 9 Enhancement Shaman PvP | WoW Forever EU - PvP Ruleset",
-      "url": "https://www.youtube.com/watch?v=mIlDZ8wVIzE",
-      "thumbnail": "https://i.ytimg.com/vi/mIlDZ8wVIzE/hqdefault.jpg",
-      "published": "2026-12-24T11:17:26+00:00"
     },
     {
       "id": "NoOxe15jjrM",
@@ -63,27 +84,6 @@
       "url": "https://www.youtube.com/watch?v=TE-8sjmhRHU",
       "thumbnail": "https://i.ytimg.com/vi/TE-8sjmhRHU/hqdefault.jpg",
       "published": "2026-12-23T18:43:42+00:00"
-    },
-    {
-      "id": "EDsC0TFi6xk",
-      "title": "when you're chilling and then swap layer O_o | #krazplayswow on #Twitch",
-      "url": "https://www.youtube.com/watch?v=EDsC0TFi6xk",
-      "thumbnail": "https://i.ytimg.com/vi/EDsC0TFi6xk/hqdefault.jpg",
-      "published": "2026-12-23T18:43:24+00:00"
-    },
-    {
-      "id": "0mQQI12L_XQ",
-      "title": "Rank 14 Grind | Enhancement Shaman | WoW Forever EU - PvP Ruleset",
-      "url": "https://www.youtube.com/watch?v=0mQQI12L_XQ",
-      "thumbnail": "https://i.ytimg.com/vi/0mQQI12L_XQ/hqdefault.jpg",
-      "published": "2026-12-22T21:54:57+00:00"
-    },
-    {
-      "id": "PsKvhfRivIs",
-      "title": "Barrow Deeps Run - Enhancement Shaman 60",
-      "url": "https://www.youtube.com/watch?v=PsKvhfRivIs",
-      "thumbnail": "https://i.ytimg.com/vi/PsKvhfRivIs/hqdefault.jpg",
-      "published": "2026-12-22T20:01:41+00:00"
     }
   ]
 }
