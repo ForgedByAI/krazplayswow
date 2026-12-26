@@ -1,6 +1,13 @@
 {
-  "updatedAt": "2026-12-26T03:01:57.478Z",
+  "updatedAt": "2026-12-26T10:00:21.900Z",
   "videos": [
+    {
+      "id": "u8SmQRh7UrQ",
+      "title": "I'm the tank...I'm the DPS | #krazplayswow on #Twitch",
+      "url": "https://www.youtube.com/watch?v=u8SmQRh7UrQ",
+      "thumbnail": "https://i.ytimg.com/vi/u8SmQRh7UrQ/hqdefault.jpg",
+      "published": "2026-12-26T06:03:35+00:00"
+    },
     {
       "id": "1ygKKWhVRfE",
       "title": "Shaman Security Services | #krazplayswow on #Twitch",
@@ -77,13 +84,6 @@
       "url": "https://www.youtube.com/watch?v=gJMkg26auZE",
       "thumbnail": "https://i.ytimg.com/vi/gJMkg26auZE/hqdefault.jpg",
       "published": "2026-12-24T16:02:51+00:00"
-    },
-    {
-      "id": "NoOxe15jjrM",
-      "title": "Starting with the Weekly, Hyjal later| Enhancement Shaman | WoW Forever EU - PvP Ruleset",
-      "url": "https://www.youtube.com/watch?v=NoOxe15jjrM",
-      "thumbnail": "https://i.ytimg.com/vi/NoOxe15jjrM/hqdefault.jpg",
-      "published": "2026-12-24T03:21:08+00:00"
     }
   ]
 }
