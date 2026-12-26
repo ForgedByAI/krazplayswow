@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-26T16:26:19.446Z",
-  "armoryUpdatedAt": "2026-12-25T19:58:04Z",
+  "updatedAt": "2026-12-26T20:54:52.891Z",
+  "armoryUpdatedAt": "2026-12-26T20:29:14Z",
   "name": "Kraz",
   "title": "Centurion Kraz",
   "level": 60,
@@ -28,7 +28,7 @@
     },
     {
       "k": "Honorable Kills",
-      "v": "4,598"
+      "v": "4,927"
     },
     {
       "k": "PvP Rank",
@@ -154,7 +154,7 @@
     },
     {
       "slot": "Trinket 1",
-      "name": "Bolt's Charged Eyeball",
+      "name": "Blackhand's Breadth",
       "quality": "RARE",
       "enchant": ""
     },
