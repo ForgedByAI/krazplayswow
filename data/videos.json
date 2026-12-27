@@ -1,19 +1,40 @@
 {
-  "updatedAt": "2026-12-27T14:40:48.309Z",
+  "updatedAt": "2026-12-27T19:48:25.361Z",
   "videos": [
+    {
+      "id": "ouaBN7UWk-U",
+      "title": "predicting the future 1:0 WSG | #krazplayswow on #Twitch",
+      "url": "https://www.youtube.com/watch?v=ouaBN7UWk-U",
+      "thumbnail": "https://i.ytimg.com/vi/ouaBN7UWk-U/hqdefault.jpg",
+      "published": "2026-12-27T18:42:43+00:00"
+    },
+    {
+      "id": "nczexy1uIiA",
+      "title": "Horde can win WSG too | #krazplayswow on #Twitch",
+      "url": "https://www.youtube.com/watch?v=nczexy1uIiA",
+      "thumbnail": "https://i.ytimg.com/vi/nczexy1uIiA/hqdefault.jpg",
+      "published": "2026-12-27T17:37:24+00:00"
+    },
+    {
+      "id": "yNQ0JE1NJCw",
+      "title": "1:1 after this fight | #krazplayswow on #Twitch",
+      "url": "https://www.youtube.com/watch?v=yNQ0JE1NJCw",
+      "thumbnail": "https://i.ytimg.com/vi/yNQ0JE1NJCw/hqdefault.jpg",
+      "published": "2026-12-27T16:26:07+00:00"
+    },
+    {
+      "id": "l_IV8XPsPNk",
+      "title": "Leveling my last alt (RAID in 2 hours) | Rank 9 Enhancement Shaman (874 gs) | WoW Forever EU - Pv...",
+      "url": "https://www.youtube.com/watch?v=l_IV8XPsPNk",
+      "thumbnail": "https://i.ytimg.com/vi/l_IV8XPsPNk/hqdefault.jpg",
+      "published": "2026-12-26T19:45:06+00:00"
+    },
     {
       "id": "W4pxqEXwAu0",
       "title": "Rank 14 Grind | Rank 9 Enhancement Shaman (874 gs) | WoW Forever EU - PvP Ruleset",
       "url": "https://www.youtube.com/watch?v=W4pxqEXwAu0",
       "thumbnail": "https://i.ytimg.com/vi/W4pxqEXwAu0/hqdefault.jpg",
       "published": "2026-12-26T22:07:52+00:00"
-    },
-    {
-      "id": "l_IV8XPsPNk",
-      "title": "Rank 14 Grind | Rank 9 Enhancement Shaman (874 gs) | WoW Forever EU - PvP Ruleset",
-      "url": "https://www.youtube.com/watch?v=l_IV8XPsPNk",
-      "thumbnail": "https://i.ytimg.com/vi/l_IV8XPsPNk/hqdefault.jpg",
-      "published": "2026-12-26T19:45:06+00:00"
     },
     {
       "id": "V3sVjQyQ_dE",
@@ -63,27 +84,6 @@
       "url": "https://www.youtube.com/watch?v=jJ8WeCXKpvY",
       "thumbnail": "https://i.ytimg.com/vi/jJ8WeCXKpvY/hqdefault.jpg",
       "published": "2026-12-25T13:40:58+00:00"
-    },
-    {
-      "id": "6T-RqdhFTLo",
-      "title": "I love playing WoW Forever ❤️ #worldofwarcraft #krazplayswow #wowforever",
-      "url": "https://www.youtube.com/watch?v=6T-RqdhFTLo",
-      "thumbnail": "https://i.ytimg.com/vi/6T-RqdhFTLo/hqdefault.jpg",
-      "published": "2026-12-25T06:35:49+00:00"
-    },
-    {
-      "id": "jBLtP-0ut1c",
-      "title": "Shaman VS Warrior | #krazplayswow on #Twitch",
-      "url": "https://www.youtube.com/watch?v=jBLtP-0ut1c",
-      "thumbnail": "https://i.ytimg.com/vi/jBLtP-0ut1c/hqdefault.jpg",
-      "published": "2026-12-25T05:36:32+00:00"
-    },
-    {
-      "id": "GX6mEmo-dD8",
-      "title": "If you need FC protector...inv me in-game | #krazplayswow on #Twitch",
-      "url": "https://www.youtube.com/watch?v=GX6mEmo-dD8",
-      "thumbnail": "https://i.ytimg.com/vi/GX6mEmo-dD8/hqdefault.jpg",
-      "published": "2026-12-24T22:52:16+00:00"
     }
   ]
 }
