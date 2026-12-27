@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-27T19:48:29.236Z",
-  "armoryUpdatedAt": "2026-12-27T17:34:06Z",
+  "updatedAt": "2026-12-27T23:55:46.533Z",
+  "armoryUpdatedAt": "2026-12-27T22:39:02Z",
   "name": "Kraz",
   "title": "Centurion Kraz",
   "level": 60,
@@ -154,7 +154,7 @@
     },
     {
       "slot": "Trinket 1",
-      "name": "Blackhand's Breadth",
+      "name": "Smolderweb's Eye",
       "quality": "RARE",
       "enchant": ""
     },

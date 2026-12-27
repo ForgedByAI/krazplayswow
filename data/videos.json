@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-27T19:48:25.361Z",
+  "updatedAt": "2026-12-27T23:55:42.983Z",
   "videos": [
+    {
+      "id": "l_IV8XPsPNk",
+      "title": "Clearing Hyjal Tonight? | Rank 9 Enhancement Shaman (874 gs) | WoW Forever EU - PvP Ruleset",
+      "url": "https://www.youtube.com/watch?v=l_IV8XPsPNk",
+      "thumbnail": "https://i.ytimg.com/vi/l_IV8XPsPNk/hqdefault.jpg",
+      "published": "2026-12-27T22:41:30+00:00"
+    },
+    {
+      "id": "cBFTtI_1cs4",
+      "title": "88 ROLL FTW (won the shoulders from the Set) | #krazplayswow on #Twitch",
+      "url": "https://www.youtube.com/watch?v=cBFTtI_1cs4",
+      "thumbnail": "https://i.ytimg.com/vi/cBFTtI_1cs4/hqdefault.jpg",
+      "published": "2026-12-27T22:15:34+00:00"
+    },
     {
       "id": "ouaBN7UWk-U",
       "title": "predicting the future 1:0 WSG | #krazplayswow on #Twitch",
@@ -21,13 +35,6 @@
       "url": "https://www.youtube.com/watch?v=yNQ0JE1NJCw",
       "thumbnail": "https://i.ytimg.com/vi/yNQ0JE1NJCw/hqdefault.jpg",
       "published": "2026-12-27T16:26:07+00:00"
-    },
-    {
-      "id": "l_IV8XPsPNk",
-      "title": "Leveling my last alt (RAID in 2 hours) | Rank 9 Enhancement Shaman (874 gs) | WoW Forever EU - Pv...",
-      "url": "https://www.youtube.com/watch?v=l_IV8XPsPNk",
-      "thumbnail": "https://i.ytimg.com/vi/l_IV8XPsPNk/hqdefault.jpg",
-      "published": "2026-12-26T19:45:06+00:00"
     },
     {
       "id": "W4pxqEXwAu0",
@@ -77,13 +84,6 @@
       "url": "https://www.youtube.com/watch?v=966t28PAU4g",
       "thumbnail": "https://i.ytimg.com/vi/966t28PAU4g/hqdefault.jpg",
       "published": "2026-12-25T19:17:57+00:00"
-    },
-    {
-      "id": "jJ8WeCXKpvY",
-      "title": "WoW Forever Addons: 30+ Must-Have Addons I Actually Use (Full UI Guide)",
-      "url": "https://www.youtube.com/watch?v=jJ8WeCXKpvY",
-      "thumbnail": "https://i.ytimg.com/vi/jJ8WeCXKpvY/hqdefault.jpg",
-      "published": "2026-12-25T13:40:58+00:00"
     }
   ]
 }
