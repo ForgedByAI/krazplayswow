@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-28T06:36:58.966Z",
-  "armoryUpdatedAt": "2026-12-27T22:39:02Z",
+  "updatedAt": "2026-12-28T17:50:42.115Z",
+  "armoryUpdatedAt": "2026-12-28T16:48:26Z",
   "name": "Kraz",
   "title": "Centurion Kraz",
   "level": 60,
@@ -8,10 +8,11 @@
   "className": "Shaman",
   "faction": "Horde",
   "spec": "Enhancement",
-  "talents": "17/34/0",
+  "talents": "17/33/1",
   "talentTrees": [
     "Elemental Combat",
-    "Enhancement"
+    "Enhancement",
+    "Restoration"
   ],
   "guild": "The Sanctuary",
   "realm": "Warforged",
@@ -36,7 +37,7 @@
     },
     {
       "k": "Talents",
-      "v": "17/34/0"
+      "v": "17/33/1"
     },
     {
       "k": "Health",
@@ -44,7 +45,7 @@
     },
     {
       "k": "Mana",
-      "v": "4,495"
+      "v": "4,615"
     }
   ],
   "professions": [
@@ -114,7 +115,7 @@
       "slot": "Wrist",
       "name": "Premier Legionnaire's Linked Bracers",
       "quality": "EPIC",
-      "enchant": "Strength +7"
+      "enchant": "+16 Spell Power"
     },
     {
       "slot": "Hands",
@@ -154,7 +155,7 @@
     },
     {
       "slot": "Trinket 1",
-      "name": "Smolderweb's Eye",
+      "name": "Blackhand's Breadth",
       "quality": "RARE",
       "enchant": ""
     },

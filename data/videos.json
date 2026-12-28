@@ -1,6 +1,27 @@
 {
-  "updatedAt": "2026-12-27T23:55:42.983Z",
+  "updatedAt": "2026-12-28T17:50:38.591Z",
   "videos": [
+    {
+      "id": "B6bLkzQyzHM",
+      "title": "Enhancement Shaman Solo Gold Farm | Zul'Farrak | WoW Forever",
+      "url": "https://www.youtube.com/watch?v=B6bLkzQyzHM",
+      "thumbnail": "https://i.ytimg.com/vi/B6bLkzQyzHM/hqdefault.jpg",
+      "published": "2026-12-28T17:10:50+00:00"
+    },
+    {
+      "id": "xBXbd4Zjiu0",
+      "title": "Enhancement Shaman Solo Gold Farm | Zul'Farrak | WoW Forever",
+      "url": "https://www.youtube.com/watch?v=xBXbd4Zjiu0",
+      "thumbnail": "https://i.ytimg.com/vi/xBXbd4Zjiu0/hqdefault.jpg",
+      "published": "2026-12-28T06:57:54+00:00"
+    },
+    {
+      "id": "5vi3ClX8RGc",
+      "title": "we had a beef and now is over | #krazplayswow on #Twitch",
+      "url": "https://www.youtube.com/watch?v=5vi3ClX8RGc",
+      "thumbnail": "https://i.ytimg.com/vi/5vi3ClX8RGc/hqdefault.jpg",
+      "published": "2026-12-28T06:10:59+00:00"
+    },
     {
       "id": "l_IV8XPsPNk",
       "title": "Clearing Hyjal Tonight? | Rank 9 Enhancement Shaman (874 gs) | WoW Forever EU - PvP Ruleset",
@@ -63,27 +84,6 @@
       "url": "https://www.youtube.com/watch?v=MtjZ7lXWpQg",
       "thumbnail": "https://i.ytimg.com/vi/MtjZ7lXWpQg/hqdefault.jpg",
       "published": "2026-12-26T17:45:59+00:00"
-    },
-    {
-      "id": "u8SmQRh7UrQ",
-      "title": "I'm the tank...I'm the DPS | #krazplayswow on #Twitch",
-      "url": "https://www.youtube.com/watch?v=u8SmQRh7UrQ",
-      "thumbnail": "https://i.ytimg.com/vi/u8SmQRh7UrQ/hqdefault.jpg",
-      "published": "2026-12-26T06:03:35+00:00"
-    },
-    {
-      "id": "1ygKKWhVRfE",
-      "title": "Shaman Security Services | #krazplayswow on #Twitch",
-      "url": "https://www.youtube.com/watch?v=1ygKKWhVRfE",
-      "thumbnail": "https://i.ytimg.com/vi/1ygKKWhVRfE/hqdefault.jpg",
-      "published": "2026-12-25T19:43:13+00:00"
-    },
-    {
-      "id": "966t28PAU4g",
-      "title": "Birthday Stream | Rank 9 Enhancement Shaman (874 gs) | WoW Forever EU - PvP Ruleset",
-      "url": "https://www.youtube.com/watch?v=966t28PAU4g",
-      "thumbnail": "https://i.ytimg.com/vi/966t28PAU4g/hqdefault.jpg",
-      "published": "2026-12-25T19:17:57+00:00"
     }
   ]
 }
