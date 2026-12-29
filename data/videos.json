@@ -1,19 +1,33 @@
 {
-  "updatedAt": "2026-12-29T18:02:30.073Z",
+  "updatedAt": "2026-12-29T23:39:54.957Z",
   "videos": [
-    {
-      "id": "x3gVZbm5QN0",
-      "title": "Zul'Farrak Skip Jump (No Epic Mount) | WoW Forever Shaman Guide",
-      "url": "https://www.youtube.com/watch?v=x3gVZbm5QN0",
-      "thumbnail": "https://i.ytimg.com/vi/x3gVZbm5QN0/hqdefault.jpg",
-      "published": "2026-12-29T15:15:11+00:00"
-    },
     {
       "id": "y9XG0t2sv0Q",
       "title": "Enhancement Shaman Doing Ony Quest Chain | Onyxia's Lair Attunement | WoW Forever",
       "url": "https://www.youtube.com/watch?v=y9XG0t2sv0Q",
       "thumbnail": "https://i.ytimg.com/vi/y9XG0t2sv0Q/hqdefault.jpg",
       "published": "2026-12-29T11:58:44+00:00"
+    },
+    {
+      "id": "3jgUakCbwao",
+      "title": "This is World of Warcraft | #krazplayswow on #Twitch",
+      "url": "https://www.youtube.com/watch?v=3jgUakCbwao",
+      "thumbnail": "https://i.ytimg.com/vi/3jgUakCbwao/hqdefault.jpg",
+      "published": "2026-12-29T19:05:40+00:00"
+    },
+    {
+      "id": "PsE2ixcW0wE",
+      "title": "ZF SKIP JUMP TUTORIAL | #krazplayswow on #Twitch",
+      "url": "https://www.youtube.com/watch?v=PsE2ixcW0wE",
+      "thumbnail": "https://i.ytimg.com/vi/PsE2ixcW0wE/hqdefault.jpg",
+      "published": "2026-12-29T18:04:50+00:00"
+    },
+    {
+      "id": "x3gVZbm5QN0",
+      "title": "Zul'Farrak Skip Jump (No Epic Mount) | WoW Forever Shaman Guide",
+      "url": "https://www.youtube.com/watch?v=x3gVZbm5QN0",
+      "thumbnail": "https://i.ytimg.com/vi/x3gVZbm5QN0/hqdefault.jpg",
+      "published": "2026-12-29T15:15:11+00:00"
     },
     {
       "id": "B6bLkzQyzHM",
@@ -70,20 +84,6 @@
       "url": "https://www.youtube.com/watch?v=ouaBN7UWk-U",
       "thumbnail": "https://i.ytimg.com/vi/ouaBN7UWk-U/hqdefault.jpg",
       "published": "2026-12-27T18:42:43+00:00"
-    },
-    {
-      "id": "nczexy1uIiA",
-      "title": "Horde can win WSG too | #krazplayswow on #Twitch",
-      "url": "https://www.youtube.com/watch?v=nczexy1uIiA",
-      "thumbnail": "https://i.ytimg.com/vi/nczexy1uIiA/hqdefault.jpg",
-      "published": "2026-12-27T17:37:24+00:00"
-    },
-    {
-      "id": "yNQ0JE1NJCw",
-      "title": "1:1 after this fight | #krazplayswow on #Twitch",
-      "url": "https://www.youtube.com/watch?v=yNQ0JE1NJCw",
-      "thumbnail": "https://i.ytimg.com/vi/yNQ0JE1NJCw/hqdefault.jpg",
-      "published": "2026-12-27T16:26:07+00:00"
     }
   ]
 }
