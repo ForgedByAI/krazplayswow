@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-28T17:50:42.115Z",
-  "armoryUpdatedAt": "2026-12-28T16:48:26Z",
+  "updatedAt": "2026-12-29T01:55:30.770Z",
+  "armoryUpdatedAt": "2026-12-28T22:40:20Z",
   "name": "Kraz",
-  "title": "Centurion Kraz",
+  "title": "Champion Kraz",
   "level": 60,
   "race": "Orc",
   "className": "Shaman",
@@ -29,11 +29,11 @@
     },
     {
       "k": "Honorable Kills",
-      "v": "4,927"
+      "v": "5,127"
     },
     {
       "k": "PvP Rank",
-      "v": 9
+      "v": 10
     },
     {
       "k": "Talents",
@@ -41,11 +41,11 @@
     },
     {
       "k": "Health",
-      "v": "4,870"
+      "v": "4,555"
     },
     {
       "k": "Mana",
-      "v": "4,615"
+      "v": "4,705"
     }
   ],
   "professions": [
@@ -131,9 +131,9 @@
     },
     {
       "slot": "Legs",
-      "name": "Leggings of Destruction",
-      "quality": "RARE",
-      "enchant": "Spell Power +5 and Armor +32"
+      "name": "Ironfeather Leggings",
+      "quality": "EPIC",
+      "enchant": "Haste +1%"
     },
     {
       "slot": "Feet",
@@ -173,7 +173,7 @@
     },
     {
       "slot": "Ranged",
-      "name": "Totem of the Storm",
+      "name": "Totem of the Maelstrom",
       "quality": "RARE",
       "enchant": ""
     }

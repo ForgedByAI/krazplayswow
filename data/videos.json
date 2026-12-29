@@ -1,19 +1,33 @@
 {
-  "updatedAt": "2026-12-28T17:50:38.591Z",
+  "updatedAt": "2026-12-29T01:55:24.649Z",
   "videos": [
     {
       "id": "B6bLkzQyzHM",
-      "title": "Enhancement Shaman Solo Gold Farm | Zul'Farrak | WoW Forever",
+      "title": "Enhancement Shaman PvP | Rank 14 Grind | WoW Forever",
       "url": "https://www.youtube.com/watch?v=B6bLkzQyzHM",
       "thumbnail": "https://i.ytimg.com/vi/B6bLkzQyzHM/hqdefault.jpg",
-      "published": "2026-12-28T17:10:50+00:00"
+      "published": "2026-12-29T00:51:26+00:00"
+    },
+    {
+      "id": "IlqBmyTy6Uc",
+      "title": "buff mages pls | #krazplayswow on #Twitch",
+      "url": "https://www.youtube.com/watch?v=IlqBmyTy6Uc",
+      "thumbnail": "https://i.ytimg.com/vi/IlqBmyTy6Uc/hqdefault.jpg",
+      "published": "2026-12-28T22:12:50+00:00"
+    },
+    {
+      "id": "0-v9O-xUngk",
+      "title": "Is shaman fun to play in PvP?? | #krazplayswow on #Twitch",
+      "url": "https://www.youtube.com/watch?v=0-v9O-xUngk",
+      "thumbnail": "https://i.ytimg.com/vi/0-v9O-xUngk/hqdefault.jpg",
+      "published": "2026-12-28T20:12:15+00:00"
     },
     {
       "id": "xBXbd4Zjiu0",
       "title": "Enhancement Shaman Solo Gold Farm | Zul'Farrak | WoW Forever",
       "url": "https://www.youtube.com/watch?v=xBXbd4Zjiu0",
       "thumbnail": "https://i.ytimg.com/vi/xBXbd4Zjiu0/hqdefault.jpg",
-      "published": "2026-12-28T06:57:54+00:00"
+      "published": "2026-12-28T18:21:52+00:00"
     },
     {
       "id": "5vi3ClX8RGc",
@@ -70,20 +84,6 @@
       "url": "https://www.youtube.com/watch?v=V3sVjQyQ_dE",
       "thumbnail": "https://i.ytimg.com/vi/V3sVjQyQ_dE/hqdefault.jpg",
       "published": "2026-12-26T19:12:47+00:00"
-    },
-    {
-      "id": "_EQbPH0lqdQ",
-      "title": "don't drink water in bg | #krazplayswow on #Twitch",
-      "url": "https://www.youtube.com/watch?v=_EQbPH0lqdQ",
-      "thumbnail": "https://i.ytimg.com/vi/_EQbPH0lqdQ/hqdefault.jpg",
-      "published": "2026-12-26T18:25:42+00:00"
-    },
-    {
-      "id": "MtjZ7lXWpQg",
-      "title": "What to do vs Warlock | #krazplayswow on #Twitch",
-      "url": "https://www.youtube.com/watch?v=MtjZ7lXWpQg",
-      "thumbnail": "https://i.ytimg.com/vi/MtjZ7lXWpQg/hqdefault.jpg",
-      "published": "2026-12-26T17:45:59+00:00"
     }
   ]
 }
