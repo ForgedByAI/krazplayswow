@@ -1,6 +1,20 @@
 {
-  "updatedAt": "2026-12-29T09:38:10.784Z",
+  "updatedAt": "2026-12-29T18:02:30.073Z",
   "videos": [
+    {
+      "id": "x3gVZbm5QN0",
+      "title": "Zul'Farrak Skip Jump (No Epic Mount) | WoW Forever Shaman Guide",
+      "url": "https://www.youtube.com/watch?v=x3gVZbm5QN0",
+      "thumbnail": "https://i.ytimg.com/vi/x3gVZbm5QN0/hqdefault.jpg",
+      "published": "2026-12-29T15:15:11+00:00"
+    },
+    {
+      "id": "y9XG0t2sv0Q",
+      "title": "Enhancement Shaman Doing Ony Quest Chain | Onyxia's Lair Attunement | WoW Forever",
+      "url": "https://www.youtube.com/watch?v=y9XG0t2sv0Q",
+      "thumbnail": "https://i.ytimg.com/vi/y9XG0t2sv0Q/hqdefault.jpg",
+      "published": "2026-12-29T11:58:44+00:00"
+    },
     {
       "id": "B6bLkzQyzHM",
       "title": "Enhancement Shaman PvP | Rank 14 Grind | WoW Forever",
@@ -70,20 +84,6 @@
       "url": "https://www.youtube.com/watch?v=yNQ0JE1NJCw",
       "thumbnail": "https://i.ytimg.com/vi/yNQ0JE1NJCw/hqdefault.jpg",
       "published": "2026-12-27T16:26:07+00:00"
-    },
-    {
-      "id": "W4pxqEXwAu0",
-      "title": "Rank 14 Grind | Rank 9 Enhancement Shaman (874 gs) | WoW Forever EU - PvP Ruleset",
-      "url": "https://www.youtube.com/watch?v=W4pxqEXwAu0",
-      "thumbnail": "https://i.ytimg.com/vi/W4pxqEXwAu0/hqdefault.jpg",
-      "published": "2026-12-26T22:07:52+00:00"
-    },
-    {
-      "id": "V3sVjQyQ_dE",
-      "title": "I'M THE WARLOCK KILLER | #krazplayswow on #Twitch",
-      "url": "https://www.youtube.com/watch?v=V3sVjQyQ_dE",
-      "thumbnail": "https://i.ytimg.com/vi/V3sVjQyQ_dE/hqdefault.jpg",
-      "published": "2026-12-26T19:12:47+00:00"
     }
   ]
 }
