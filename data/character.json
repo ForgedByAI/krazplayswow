@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-29T23:39:58.493Z",
-  "armoryUpdatedAt": "2026-12-29T16:47:50Z",
+  "updatedAt": "2026-12-30T06:29:57.692Z",
+  "armoryUpdatedAt": "2026-12-30T00:16:39Z",
   "name": "Kraz",
   "title": "Champion Kraz",
   "level": 60,
@@ -29,7 +29,7 @@
     },
     {
       "k": "Honorable Kills",
-      "v": "5,129"
+      "v": "5,132"
     },
     {
       "k": "PvP Rank",
@@ -41,11 +41,11 @@
     },
     {
       "k": "Health",
-      "v": "4,555"
+      "v": "4,570"
     },
     {
       "k": "Mana",
-      "v": "4,705"
+      "v": "4,660"
     }
   ],
   "professions": [
@@ -107,9 +107,9 @@
     },
     {
       "slot": "Chest",
-      "name": "Bloodmail Hauberk",
+      "name": "Beaststalker's Tunic",
       "quality": "RARE",
-      "enchant": "Spell Power +5 and Armor +32"
+      "enchant": ""
     },
     {
       "slot": "Wrist",
@@ -173,7 +173,7 @@
     },
     {
       "slot": "Ranged",
-      "name": "Totem of the Maelstrom",
+      "name": "Totem of the Storm",
       "quality": "RARE",
       "enchant": ""
     }
