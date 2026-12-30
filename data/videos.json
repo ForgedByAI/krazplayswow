@@ -1,12 +1,19 @@
 {
-  "updatedAt": "2026-12-29T23:39:54.957Z",
+  "updatedAt": "2026-12-30T15:11:59.885Z",
   "videos": [
+    {
+      "id": "wJ353XpQDMc",
+      "title": "Enhancement Shaman | Weekly Quest | PvP Quest | Raids | Gold Farm | WoW Forever",
+      "url": "https://www.youtube.com/watch?v=wJ353XpQDMc",
+      "thumbnail": "https://i.ytimg.com/vi/wJ353XpQDMc/hqdefault.jpg",
+      "published": "2026-12-30T11:44:50+00:00"
+    },
     {
       "id": "y9XG0t2sv0Q",
       "title": "Enhancement Shaman Doing Ony Quest Chain | Onyxia's Lair Attunement | WoW Forever",
       "url": "https://www.youtube.com/watch?v=y9XG0t2sv0Q",
       "thumbnail": "https://i.ytimg.com/vi/y9XG0t2sv0Q/hqdefault.jpg",
-      "published": "2026-12-29T11:58:44+00:00"
+      "published": "2026-12-30T02:01:11+00:00"
     },
     {
       "id": "3jgUakCbwao",
@@ -77,13 +84,6 @@
       "url": "https://www.youtube.com/watch?v=cBFTtI_1cs4",
       "thumbnail": "https://i.ytimg.com/vi/cBFTtI_1cs4/hqdefault.jpg",
       "published": "2026-12-27T22:15:34+00:00"
-    },
-    {
-      "id": "ouaBN7UWk-U",
-      "title": "predicting the future 1:0 WSG | #krazplayswow on #Twitch",
-      "url": "https://www.youtube.com/watch?v=ouaBN7UWk-U",
-      "thumbnail": "https://i.ytimg.com/vi/ouaBN7UWk-U/hqdefault.jpg",
-      "published": "2026-12-27T18:42:43+00:00"
     }
   ]
 }
