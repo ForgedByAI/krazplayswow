@@ -1,12 +1,40 @@
 {
-  "updatedAt": "2026-12-30T15:11:59.885Z",
+  "updatedAt": "2026-12-30T23:50:18.329Z",
   "videos": [
+    {
+      "id": "Ty2Zb86Hm70",
+      "title": "When A and D SPAM habit goes wrong...:D | #krazplayswow on #Twitch",
+      "url": "https://www.youtube.com/watch?v=Ty2Zb86Hm70",
+      "thumbnail": "https://i.ytimg.com/vi/Ty2Zb86Hm70/hqdefault.jpg",
+      "published": "2026-12-30T23:00:58+00:00"
+    },
     {
       "id": "wJ353XpQDMc",
       "title": "Enhancement Shaman | Weekly Quest | PvP Quest | Raids | Gold Farm | WoW Forever",
       "url": "https://www.youtube.com/watch?v=wJ353XpQDMc",
       "thumbnail": "https://i.ytimg.com/vi/wJ353XpQDMc/hqdefault.jpg",
       "published": "2026-12-30T11:44:50+00:00"
+    },
+    {
+      "id": "7KNri4jnpFU",
+      "title": "We will convert you all...FOR THE HORDE | #krazplayswow on #Twitch",
+      "url": "https://www.youtube.com/watch?v=7KNri4jnpFU",
+      "thumbnail": "https://i.ytimg.com/vi/7KNri4jnpFU/hqdefault.jpg",
+      "published": "2026-12-30T20:46:55+00:00"
+    },
+    {
+      "id": "eLHzscAUdTo",
+      "title": "Finally some fighting in AV | #krazplayswow on #Twitch",
+      "url": "https://www.youtube.com/watch?v=eLHzscAUdTo",
+      "thumbnail": "https://i.ytimg.com/vi/eLHzscAUdTo/hqdefault.jpg",
+      "published": "2026-12-30T19:16:37+00:00"
+    },
+    {
+      "id": "AVPOeMc7nhM",
+      "title": "Locks have a new ability: Vanish | #krazplayswow on #Twitch",
+      "url": "https://www.youtube.com/watch?v=AVPOeMc7nhM",
+      "thumbnail": "https://i.ytimg.com/vi/AVPOeMc7nhM/hqdefault.jpg",
+      "published": "2026-12-30T18:29:28+00:00"
     },
     {
       "id": "y9XG0t2sv0Q",
@@ -56,34 +84,6 @@
       "url": "https://www.youtube.com/watch?v=0-v9O-xUngk",
       "thumbnail": "https://i.ytimg.com/vi/0-v9O-xUngk/hqdefault.jpg",
       "published": "2026-12-28T20:12:15+00:00"
-    },
-    {
-      "id": "xBXbd4Zjiu0",
-      "title": "Enhancement Shaman Solo Gold Farm | Zul'Farrak | WoW Forever",
-      "url": "https://www.youtube.com/watch?v=xBXbd4Zjiu0",
-      "thumbnail": "https://i.ytimg.com/vi/xBXbd4Zjiu0/hqdefault.jpg",
-      "published": "2026-12-28T18:21:52+00:00"
-    },
-    {
-      "id": "5vi3ClX8RGc",
-      "title": "we had a beef and now is over | #krazplayswow on #Twitch",
-      "url": "https://www.youtube.com/watch?v=5vi3ClX8RGc",
-      "thumbnail": "https://i.ytimg.com/vi/5vi3ClX8RGc/hqdefault.jpg",
-      "published": "2026-12-28T06:10:59+00:00"
-    },
-    {
-      "id": "l_IV8XPsPNk",
-      "title": "Clearing Hyjal Tonight? | Rank 9 Enhancement Shaman (874 gs) | WoW Forever EU - PvP Ruleset",
-      "url": "https://www.youtube.com/watch?v=l_IV8XPsPNk",
-      "thumbnail": "https://i.ytimg.com/vi/l_IV8XPsPNk/hqdefault.jpg",
-      "published": "2026-12-27T22:41:30+00:00"
-    },
-    {
-      "id": "cBFTtI_1cs4",
-      "title": "88 ROLL FTW (won the shoulders from the Set) | #krazplayswow on #Twitch",
-      "url": "https://www.youtube.com/watch?v=cBFTtI_1cs4",
-      "thumbnail": "https://i.ytimg.com/vi/cBFTtI_1cs4/hqdefault.jpg",
-      "published": "2026-12-27T22:15:34+00:00"
     }
   ]
 }
