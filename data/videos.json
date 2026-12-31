@@ -1,6 +1,13 @@
 {
-  "updatedAt": "2026-12-31T02:43:31.157Z",
+  "updatedAt": "2026-12-31T10:57:18.304Z",
   "videos": [
+    {
+      "id": "ABe4yWGVh7I",
+      "title": "Enhancement Shaman | Weekly Quest | PvP Quest | Raids | Gold Farm | WoW Forever",
+      "url": "https://www.youtube.com/watch?v=ABe4yWGVh7I",
+      "thumbnail": "https://i.ytimg.com/vi/ABe4yWGVh7I/hqdefault.jpg",
+      "published": "2026-12-31T07:50:01+00:00"
+    },
     {
       "id": "wJ353XpQDMc",
       "title": "Enhancement Shaman | Weekly Quest | PvP Quest | Raids | Gold Farm | WoW Forever",
@@ -77,13 +84,6 @@
       "url": "https://www.youtube.com/watch?v=IlqBmyTy6Uc",
       "thumbnail": "https://i.ytimg.com/vi/IlqBmyTy6Uc/hqdefault.jpg",
       "published": "2026-12-28T22:12:50+00:00"
-    },
-    {
-      "id": "0-v9O-xUngk",
-      "title": "Is shaman fun to play in PvP?? | #krazplayswow on #Twitch",
-      "url": "https://www.youtube.com/watch?v=0-v9O-xUngk",
-      "thumbnail": "https://i.ytimg.com/vi/0-v9O-xUngk/hqdefault.jpg",
-      "published": "2026-12-28T20:12:15+00:00"
     }
   ]
 }
