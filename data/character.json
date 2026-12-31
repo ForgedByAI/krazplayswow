@@ -1,6 +1,6 @@
 {
-  "updatedAt": "2026-12-31T10:57:21.910Z",
-  "armoryUpdatedAt": "2026-12-30T23:28:40Z",
+  "updatedAt": "2026-12-31T18:46:36.216Z",
+  "armoryUpdatedAt": "2026-12-31T16:30:34Z",
   "name": "Kraz",
   "title": "Champion Kraz",
   "level": 60,
@@ -8,7 +8,7 @@
   "className": "Shaman",
   "faction": "Horde",
   "spec": "Enhancement",
-  "talents": "17/33/1",
+  "talents": "16/34/1",
   "talentTrees": [
     "Elemental Combat",
     "Enhancement",
@@ -29,7 +29,7 @@
     },
     {
       "k": "Honorable Kills",
-      "v": "6,039"
+      "v": "6,169"
     },
     {
       "k": "PvP Rank",
@@ -37,15 +37,15 @@
     },
     {
       "k": "Talents",
-      "v": "17/33/1"
+      "v": "16/34/1"
     },
     {
       "k": "Health",
-      "v": "4,660"
+      "v": "5,365"
     },
     {
       "k": "Mana",
-      "v": "4,285"
+      "v": "3,700"
     }
   ],
   "professions": [
@@ -57,7 +57,7 @@
     },
     {
       "name": "Herbalism",
-      "skill": 1,
+      "skill": 3,
       "max": 75,
       "icon": "https://render.worldofwarcraft.com/forever-eu/icons/56/136246.jpg"
     },
@@ -83,7 +83,7 @@
   "equipment": [
     {
       "slot": "Head",
-      "name": "Black Dragonscale Helm",
+      "name": "Spiritcaller Crown",
       "quality": "EPIC",
       "enchant": "Haste +1%"
     },
@@ -109,7 +109,7 @@
       "slot": "Chest",
       "name": "Vest of the Lightless Sky",
       "quality": "EPIC",
-      "enchant": ""
+      "enchant": "All Stats +4"
     },
     {
       "slot": "Wrist",

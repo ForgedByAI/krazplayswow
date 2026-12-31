@@ -1,12 +1,33 @@
 {
-  "updatedAt": "2026-12-31T10:57:18.304Z",
+  "updatedAt": "2026-12-31T18:46:32.854Z",
   "videos": [
     {
+      "id": "keYB1x2aNpc",
+      "title": "t-t-t-tripple kill. Let me show you the SHAMAN WAY | #krazplayswow on #Twitch",
+      "url": "https://www.youtube.com/watch?v=keYB1x2aNpc",
+      "thumbnail": "https://i.ytimg.com/vi/keYB1x2aNpc/hqdefault.jpg",
+      "published": "2026-12-31T18:38:35+00:00"
+    },
+    {
+      "id": "Kmj0bCQnmC4",
+      "title": "how to get 1% haste enchant | #krazplayswow on #Twitch",
+      "url": "https://www.youtube.com/watch?v=Kmj0bCQnmC4",
+      "thumbnail": "https://i.ytimg.com/vi/Kmj0bCQnmC4/hqdefault.jpg",
+      "published": "2026-12-31T17:01:31+00:00"
+    },
+    {
       "id": "ABe4yWGVh7I",
-      "title": "Enhancement Shaman | Weekly Quest | PvP Quest | Raids | Gold Farm | WoW Forever",
+      "title": "FINAL 2026 STREAM | RANK 14 GRIND | 60 Enhancement Shaman | Gold Farm | PvP EU | WoW Forever",
       "url": "https://www.youtube.com/watch?v=ABe4yWGVh7I",
       "thumbnail": "https://i.ytimg.com/vi/ABe4yWGVh7I/hqdefault.jpg",
       "published": "2026-12-31T07:50:01+00:00"
+    },
+    {
+      "id": "4nzLkYcIKpc",
+      "title": "Enhancement Shaman Guide: Gear, Talents, Macros & Keybinds | WoW Forever",
+      "url": "https://www.youtube.com/watch?v=4nzLkYcIKpc",
+      "thumbnail": "https://i.ytimg.com/vi/4nzLkYcIKpc/hqdefault.jpg",
+      "published": "2026-12-31T16:12:01+00:00"
     },
     {
       "id": "wJ353XpQDMc",
@@ -63,27 +84,6 @@
       "url": "https://www.youtube.com/watch?v=PsE2ixcW0wE",
       "thumbnail": "https://i.ytimg.com/vi/PsE2ixcW0wE/hqdefault.jpg",
       "published": "2026-12-29T18:04:50+00:00"
-    },
-    {
-      "id": "x3gVZbm5QN0",
-      "title": "Zul'Farrak Skip Jump (No Epic Mount) | WoW Forever Shaman Guide",
-      "url": "https://www.youtube.com/watch?v=x3gVZbm5QN0",
-      "thumbnail": "https://i.ytimg.com/vi/x3gVZbm5QN0/hqdefault.jpg",
-      "published": "2026-12-29T15:15:11+00:00"
-    },
-    {
-      "id": "B6bLkzQyzHM",
-      "title": "Enhancement Shaman PvP | Rank 14 Grind | WoW Forever",
-      "url": "https://www.youtube.com/watch?v=B6bLkzQyzHM",
-      "thumbnail": "https://i.ytimg.com/vi/B6bLkzQyzHM/hqdefault.jpg",
-      "published": "2026-12-29T00:51:26+00:00"
-    },
-    {
-      "id": "IlqBmyTy6Uc",
-      "title": "buff mages pls | #krazplayswow on #Twitch",
-      "url": "https://www.youtube.com/watch?v=IlqBmyTy6Uc",
-      "thumbnail": "https://i.ytimg.com/vi/IlqBmyTy6Uc/hqdefault.jpg",
-      "published": "2026-12-28T22:12:50+00:00"
     }
   ]
 }
