@@ -1,6 +1,27 @@
 {
-  "updatedAt": "2027-01-01T17:26:04.207Z",
+  "updatedAt": "2027-01-01T23:39:15.945Z",
   "videos": [
+    {
+      "id": "w2_8eRhQ1_Y",
+      "title": "FIRST 2027 STREAM | RANK 14 GRIND | 60 Enh Shaman | Gold Farm | PvP EU | WoW Forever | !guide !ad...",
+      "url": "https://www.youtube.com/watch?v=w2_8eRhQ1_Y",
+      "thumbnail": "https://i.ytimg.com/vi/w2_8eRhQ1_Y/hqdefault.jpg",
+      "published": "2026-12-31T20:12:27+00:00"
+    },
+    {
+      "id": "vbpPjmmCBoQ",
+      "title": "real SHAMAN is here (sry i'm sick) | #krazplayswow on #Twitch",
+      "url": "https://www.youtube.com/watch?v=vbpPjmmCBoQ",
+      "thumbnail": "https://i.ytimg.com/vi/vbpPjmmCBoQ/hqdefault.jpg",
+      "published": "2027-01-01T20:35:37+00:00"
+    },
+    {
+      "id": "jHLz05tdzJA",
+      "title": "Shaman VS Paladin | #krazplayswow on #Twitch",
+      "url": "https://www.youtube.com/watch?v=jHLz05tdzJA",
+      "thumbnail": "https://i.ytimg.com/vi/jHLz05tdzJA/hqdefault.jpg",
+      "published": "2027-01-01T19:10:49+00:00"
+    },
     {
       "id": "CKRp5J4xlL8",
       "title": "grounding bugged??? WhATT? | #krazplayswow on #Twitch",
@@ -14,13 +35,6 @@
       "url": "https://www.youtube.com/watch?v=3d1ct4od6ss",
       "thumbnail": "https://i.ytimg.com/vi/3d1ct4od6ss/hqdefault.jpg",
       "published": "2027-01-01T17:10:21+00:00"
-    },
-    {
-      "id": "w2_8eRhQ1_Y",
-      "title": "FIRST 2027 STREAM | RANK 14 GRIND | 60 Enh Shaman | Gold Farm | PvP EU | WoW Forever | !guide !ad...",
-      "url": "https://www.youtube.com/watch?v=w2_8eRhQ1_Y",
-      "thumbnail": "https://i.ytimg.com/vi/w2_8eRhQ1_Y/hqdefault.jpg",
-      "published": "2026-12-31T20:12:27+00:00"
     },
     {
       "id": "X9zqngysgMw",
@@ -70,20 +84,6 @@
       "url": "https://www.youtube.com/watch?v=Ty2Zb86Hm70",
       "thumbnail": "https://i.ytimg.com/vi/Ty2Zb86Hm70/hqdefault.jpg",
       "published": "2026-12-30T23:00:58+00:00"
-    },
-    {
-      "id": "7KNri4jnpFU",
-      "title": "We will convert you all...FOR THE HORDE | #krazplayswow on #Twitch",
-      "url": "https://www.youtube.com/watch?v=7KNri4jnpFU",
-      "thumbnail": "https://i.ytimg.com/vi/7KNri4jnpFU/hqdefault.jpg",
-      "published": "2026-12-30T20:46:55+00:00"
-    },
-    {
-      "id": "eLHzscAUdTo",
-      "title": "Finally some fighting in AV | #krazplayswow on #Twitch",
-      "url": "https://www.youtube.com/watch?v=eLHzscAUdTo",
-      "thumbnail": "https://i.ytimg.com/vi/eLHzscAUdTo/hqdefault.jpg",
-      "published": "2026-12-30T19:16:37+00:00"
     }
   ]
 }
