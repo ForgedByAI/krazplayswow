@@ -1,19 +1,40 @@
 {
-  "updatedAt": "2027-01-01T08:21:32.948Z",
+  "updatedAt": "2027-01-01T17:26:04.207Z",
   "videos": [
+    {
+      "id": "CKRp5J4xlL8",
+      "title": "grounding bugged??? WhATT? | #krazplayswow on #Twitch",
+      "url": "https://www.youtube.com/watch?v=CKRp5J4xlL8",
+      "thumbnail": "https://i.ytimg.com/vi/CKRp5J4xlL8/hqdefault.jpg",
+      "published": "2027-01-01T17:20:20+00:00"
+    },
+    {
+      "id": "3d1ct4od6ss",
+      "title": "Rank 11 currently...that was a fast one. | #krazplayswow on #Twitch",
+      "url": "https://www.youtube.com/watch?v=3d1ct4od6ss",
+      "thumbnail": "https://i.ytimg.com/vi/3d1ct4od6ss/hqdefault.jpg",
+      "published": "2027-01-01T17:10:21+00:00"
+    },
+    {
+      "id": "w2_8eRhQ1_Y",
+      "title": "FIRST 2027 STREAM | RANK 14 GRIND | 60 Enh Shaman | Gold Farm | PvP EU | WoW Forever | !guide !ad...",
+      "url": "https://www.youtube.com/watch?v=w2_8eRhQ1_Y",
+      "thumbnail": "https://i.ytimg.com/vi/w2_8eRhQ1_Y/hqdefault.jpg",
+      "published": "2026-12-31T20:12:27+00:00"
+    },
+    {
+      "id": "X9zqngysgMw",
+      "title": "My WoW Forever Settings: Every Option I Use (Copy Them)",
+      "url": "https://www.youtube.com/watch?v=X9zqngysgMw",
+      "thumbnail": "https://i.ytimg.com/vi/X9zqngysgMw/hqdefault.jpg",
+      "published": "2027-01-01T11:30:12+00:00"
+    },
     {
       "id": "ABe4yWGVh7I",
       "title": "FINAL 2026 STREAM | RANK 14 GRIND | 60 Enhancement Shaman | Gold Farm | PvP EU | WoW Forever",
       "url": "https://www.youtube.com/watch?v=ABe4yWGVh7I",
       "thumbnail": "https://i.ytimg.com/vi/ABe4yWGVh7I/hqdefault.jpg",
       "published": "2026-12-31T20:42:35+00:00"
-    },
-    {
-      "id": "w2_8eRhQ1_Y",
-      "title": "FINAL 2026 STREAM | RANK 14 GRIND | 60 Enhancement Shaman | Gold Farm | PvP EU | WoW Forever",
-      "url": "https://www.youtube.com/watch?v=w2_8eRhQ1_Y",
-      "thumbnail": "https://i.ytimg.com/vi/w2_8eRhQ1_Y/hqdefault.jpg",
-      "published": "2026-12-31T20:12:27+00:00"
     },
     {
       "id": "keYB1x2aNpc",
@@ -63,27 +84,6 @@
       "url": "https://www.youtube.com/watch?v=eLHzscAUdTo",
       "thumbnail": "https://i.ytimg.com/vi/eLHzscAUdTo/hqdefault.jpg",
       "published": "2026-12-30T19:16:37+00:00"
-    },
-    {
-      "id": "AVPOeMc7nhM",
-      "title": "Locks have a new ability: Vanish | #krazplayswow on #Twitch",
-      "url": "https://www.youtube.com/watch?v=AVPOeMc7nhM",
-      "thumbnail": "https://i.ytimg.com/vi/AVPOeMc7nhM/hqdefault.jpg",
-      "published": "2026-12-30T18:29:28+00:00"
-    },
-    {
-      "id": "y9XG0t2sv0Q",
-      "title": "Enhancement Shaman Doing Ony Quest Chain | Onyxia's Lair Attunement | WoW Forever",
-      "url": "https://www.youtube.com/watch?v=y9XG0t2sv0Q",
-      "thumbnail": "https://i.ytimg.com/vi/y9XG0t2sv0Q/hqdefault.jpg",
-      "published": "2026-12-30T02:01:11+00:00"
-    },
-    {
-      "id": "3jgUakCbwao",
-      "title": "This is World of Warcraft | #krazplayswow on #Twitch",
-      "url": "https://www.youtube.com/watch?v=3jgUakCbwao",
-      "thumbnail": "https://i.ytimg.com/vi/3jgUakCbwao/hqdefault.jpg",
-      "published": "2026-12-29T19:05:40+00:00"
     }
   ]
 }
